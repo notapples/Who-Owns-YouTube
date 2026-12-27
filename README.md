@@ -25,3 +25,21 @@ The script loads the [channel list](channels.json) from GitHub and matches YouTu
 The panel distinguishes ownership changes from minority investments and revenue deals. Some deals are historical. A channel without a triangle may simply be missing from the list.
 
 [Suggest a channel or report a correction](https://github.com/notapples/Who-Owns-YouTube/issues/new) · [View the script](who-owns-youtube.user.js)
+
+## Frequently asked questions
+
+### How do I know if a YouTube channel was bought by a company?
+
+Install this userscript in Tampermonkey, then browse YouTube. Channels with a documented ownership change, private-equity investment, minority stake, creator buyout, or revenue-licensing deal get a ⚠ beside their name. Hover or click it for the party involved, deal type, date, and sources.
+
+### Which channels does it cover?
+
+366 channels across creator, show, gaming, news, and entertainment categories, matched by handle or channel ID. The list lives in channels.json and updates without reinstalling the script.
+
+### Does it track my watch history?
+
+No. Matching happens in your browser. The script only downloads the public channel list from GitHub; it never sends your watch history anywhere.
+
+### A channel has no triangle. Is it independent?
+
+Not necessarily. It may simply be missing from the list or have no documented deal. Suggest a channel or correction via Issues.
