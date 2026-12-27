@@ -1,0 +1,2545 @@
+{
+  "version": 1,
+  "facts": {
+    "veritasium": {
+      "type": "pe",
+      "party": "Electrify Video Partners",
+      "date": "21 Apr 2023",
+      "note": "Electrify announced a majority investment in Veritasium. Capital D, a private equity firm, later invested in Electrify.",
+      "sources": [
+        "https://www.electrify.video/news/electrify-completes-majority-investment-in-veritasium",
+        "https://capitald.com/portfolio/electrify-video-partners/",
+        "https://www.electrify.video/news/electrify-now-has-access-to-85m-in-funding-partnership-with-capital-d"
+      ]
+    },
+    "mentour": {
+      "type": "pe",
+      "party": "Electrify Video Partners",
+      "date": "22 Jul 2024",
+      "note": "Electrify announced an investment in both Mentour channels. Capital D backs Electrify. The announcement does not specify a percentage.",
+      "sources": [
+        "https://www.electrify.video/news/electrify-video-partners-expands-portfolio-with-mentour-pilot-and-mentour-now-investment",
+        "https://capitald.com/portfolio/electrify-video-partners/"
+      ]
+    },
+    "history": {
+      "type": "pe",
+      "party": "Electrify Video Partners",
+      "date": "12 Apr 2024",
+      "note": "Electrify announced an investment in Simple History. Private equity firm Capital D backs Electrify. The size of the stake was not disclosed here.",
+      "sources": [
+        "https://www.electrify.video/news/electrify-video-partners-announces-landmark-investment-in-simple-history",
+        "https://capitald.com/portfolio/electrify-video-partners/"
+      ]
+    },
+    "astrum": {
+      "type": "pe",
+      "party": "Electrify Video Partners",
+      "date": "Partnership began in 2021",
+      "note": "Capital D lists Astrum among Electrify’s investments. Its own investment is in Electrify. The channel ownership percentage is unspecified.",
+      "sources": [
+        "https://capitald.com/portfolio/electrify-video-partners/",
+        "https://www.electrify.video/our-brands"
+      ]
+    },
+    "coding": {
+      "type": "pe",
+      "party": "Electrify Video Partners",
+      "date": "Partnership began in 2024",
+      "note": "Capital D lists Fireship among Electrify’s investments. Capital D invested in Electrify. No channel ownership percentage is given.",
+      "sources": [
+        "https://capitald.com/portfolio/electrify-video-partners/",
+        "https://www.electrify.video/our-brands"
+      ]
+    },
+    "fern": {
+      "type": "pe",
+      "party": "Electrify Video Partners",
+      "date": "Partnership began in 2024",
+      "note": "Electrify includes fern among its creator investments. Private equity firm Capital D backs Electrify. The size of the channel stake is unclear.",
+      "sources": [
+        "https://www.electrify.video/news/electrify-names-digital-media-pioneer-tim-shey-as-chair-2",
+        "https://www.electrify.video/our-brands",
+        "https://capitald.com/portfolio/electrify-video-partners/"
+      ]
+    },
+    "moonbug": {
+      "type": "pe",
+      "party": "Moonbug → Candle Media",
+      "date": "Announced 4 Nov 2021",
+      "note": "Blackstone backed the company that acquired Moonbug. These shows are part of Moonbug’s children’s entertainment business.",
+      "sources": [
+        "https://www.blackstone.com/news/press/moonbug-entertainment-to-be-acquired-by-next-generation-media-company-backed-by-kevin-mayer-tom-staggs-and-blackstone/",
+        "https://candlemedia.com/moonbug/",
+        "https://www.moonbug.com/uk-tax-strategy"
+      ]
+    },
+    "sunshine": {
+      "type": "pe",
+      "party": "Hello Sunshine → Candle Media",
+      "date": "2021",
+      "note": "Hello Sunshine announced a majority investment by the media company backed by Blackstone, Kevin Mayer and Tom Staggs.",
+      "sources": [
+        "https://www.blackstone.com/news/press/hello-sunshine-announces-majority-investment-from-newly-formed-next-generation-media-company-backed-by-kevin-mayer-tom-staggs-and-blackstone/",
+        "https://www.blackstone.com/news/press/westbrook-inc-announces-strategic-minority-investment-from-candle-media-next-generation-media-company-backed-by-kevin-mayer-tom-staggs-and-blackstone/"
+      ]
+    },
+    "smosh": {
+      "type": "buyout",
+      "party": "Ian Hecox & Anthony Padilla",
+      "date": "20 Jun 2023",
+      "note": "Smosh’s founders bought back majority control of the company from Mythical.",
+      "sources": [
+        "https://www.tubefilter.com/2023/06/20/anthony-padilla-ian-hecox-buy-smosh/",
+        "https://www.linkedin.com/posts/mythical-entertainment_smosh-co-founders-anthony-padilla-ian-hecox-activity-7076957079646683136-Iar7"
+      ]
+    },
+    "mythical": {
+      "type": "minority",
+      "party": "Mythical",
+      "date": "20 Jun 2023",
+      "note": "Mythical retained a minority stake in Smosh at the buyback. Its current percentage is unconfirmed.",
+      "sources": [
+        "https://www.tubefilter.com/2023/06/20/anthony-padilla-ian-hecox-buy-smosh/",
+        "https://www.linkedin.com/posts/mythical-entertainment_smosh-co-founders-anthony-padilla-ian-hecox-activity-7076957079646683136-Iar7"
+      ]
+    },
+    "bomb": {
+      "type": "buyout",
+      "party": "Jeff Bakalar & Jeff Grubb",
+      "date": "Confirmed Aug 2025",
+      "note": "Giant Bomb confirmed that Fandom sold the entire business to Bakalar and Grubb.",
+      "sources": [
+        "https://giantbomb.com/articles/giant-bomb-is-under-new-ownership-heres-an-faq"
+      ]
+    },
+    "spotter": {
+      "type": "rights",
+      "party": "Spotter",
+      "date": "Reported in 2022",
+      "note": "Spotter named this creator in its catalog licensing program. These deals cover revenue from videos. They do not transfer channel ownership. A deal may have expired.",
+      "sources": [
+        "https://www.prnewswire.com/news-releases/spotter-to-invest-1-billion-dollars-in-youtube-creators-301483582.html",
+        "https://www.prnewswire.com/news-releases/spotter-deploys-600-million-to-youtube-creators-301626907.html",
+        "https://www.spotter.com/creator-capital"
+      ]
+    },
+    "unspeakable": {
+      "type": "rights",
+      "party": "Spotter",
+      "date": "19 Sep 2022",
+      "note": "Spotter reported multiple deals with Unspeakable. Licensing concerns video revenue and does not establish channel ownership or an ongoing contract.",
+      "sources": [
+        "https://www.prnewswire.com/news-releases/spotter-deploys-600-million-to-youtube-creators-301626907.html",
+        "https://www.spotter.com/creator-capital"
+      ]
+    },
+    "dude": {
+      "type": "investment",
+      "party": "Highmount Capital",
+      "date": "Apr 2024",
+      "note": "Highmount arranged an equity investment in Dude Perfect. These sources do not establish the percentage or a change of control.",
+      "sources": [
+        "https://www.yahoo.com/entertainment/youtube-dude-perfect-scores-100-132916985.html",
+        "https://www.linkedin.com/posts/pittco-management_dude-perfect-on-new-100m-investment-want-activity-7186740595372011522-ARrk"
+      ]
+    },
+    "theorist": {
+      "type": "company",
+      "party": "Lunar X",
+      "date": "2022",
+      "note": "Lunar X acquired Theorist Media. The deal covered the company behind this channel. Style Theory launched after the acquisition.",
+      "sources": [
+        "https://www.theoristmedia.com/about/"
+      ]
+    },
+    "react": {
+      "type": "company",
+      "party": "Electric Monster",
+      "date": "18 Nov 2021",
+      "note": "Electric Monster acquired React Media, including its YouTube brands and accounts.",
+      "sources": [
+        "https://www.prnewswire.com/news-releases/new-digital-entertainment-company-electric-monster-raises-significant-capital-to-acquire-and-grow-digital-channels-acquires-well-known-media-brand-react-media-301426112.html"
+      ]
+    },
+    "donut": {
+      "type": "company",
+      "party": "Recurrent Ventures",
+      "date": "9 Nov 2021",
+      "note": "Recurrent acquired Donut Media, the automotive video business.",
+      "sources": [
+        "https://recurrent.io/recurrent-ventures-acquires-donut-media-the-largest-automotive-brand-on-youtube/"
+      ]
+    },
+    "roku": {
+      "type": "company",
+      "party": "Roku",
+      "date": "19 Mar 2021",
+      "note": "Roku acquired all outstanding shares of the company behind This Old House.",
+      "sources": [
+        "https://image.roku.com/c3VwcG9ydC1B/2022-Annual-Report.pdf#page=83"
+      ]
+    },
+    "junkies": {
+      "type": "company",
+      "party": "Fandom",
+      "date": "2 Jul 2018",
+      "note": "Fandom acquired Screen Junkies from Defy Media.",
+      "sources": [
+        "https://www.prnewswire.com/news-releases/fandom-acquires-screen-junkies-300675128.html"
+      ]
+    },
+    "gamespot": {
+      "type": "company",
+      "party": "Fandom",
+      "date": "3 Oct 2022",
+      "note": "Fandom acquired this brand from Red Ventures as part of a larger portfolio deal.",
+      "sources": [
+        "https://www.prnewswire.com/news-releases/fandom-acquires-leading-entertainment--gaming-brands-including-gamespot-tv-guide-and-metacritic-301638635.html"
+      ]
+    },
+    "ign": {
+      "type": "company",
+      "party": "IGN Entertainment → Ziff Davis",
+      "date": "",
+      "note": "This channel represents a brand in the IGN Entertainment → Ziff Davis portfolio.",
+      "sources": [
+        "https://www.prnewswire.com/news-releases/ign-entertainment-launches-imagine-a-cultural--cognitive-ai-platform-for-audience-intelligence-302565292.html"
+      ]
+    },
+    "jukin": {
+      "type": "company",
+      "party": "Trusted Media Brands",
+      "date": "12 Aug 2021",
+      "note": "Trusted Media Brands acquired Jukin Media, the company behind this video brand.",
+      "sources": [
+        "https://www.prnewswire.com/news-releases/trusted-media-brands-announces-acquisition-of-leading-streaming-and-social-video-company-jukin-media-to-form-multi-faceted-digital-media-company-301354389.html",
+        "https://www.prnewswire.com/news-releases/jukin-media-launches-failarmy-and-the-pet-collective-channels-on-sling-tv-301317663.html"
+      ]
+    },
+    "soul": {
+      "type": "company",
+      "party": "TheSoul Group",
+      "date": "",
+      "note": "This channel represents a brand in the TheSoul Group portfolio.",
+      "sources": [
+        "https://thesoul.group/our-brands",
+        "https://thesoul.group/content-partnerships"
+      ]
+    },
+    "lad": {
+      "type": "company",
+      "party": "LADbible Group",
+      "date": "",
+      "note": "This channel represents a brand in the LADbible Group portfolio.",
+      "sources": [
+        "https://www.ladbiblegroup.com/about-us/our-brands/"
+      ]
+    },
+    "sony": {
+      "type": "company",
+      "party": "Sony Pictures",
+      "date": "9 Aug 2021",
+      "note": "Sony Pictures announced it had completed the acquisition of the company operating Crunchyroll.",
+      "sources": [
+        "https://www.sony.com/en/SonyInfo/IR/news/20210809_E.pdf#page=1"
+      ]
+    },
+    "screen": {
+      "type": "company",
+      "party": "Valnet",
+      "date": "",
+      "note": "This channel represents a brand in the Valnet portfolio.",
+      "sources": [
+        "https://www.valnetinc.com/en/screen"
+      ]
+    },
+    "gamerant": {
+      "type": "company",
+      "party": "Valnet",
+      "date": "2019",
+      "note": "Valnet acquired the Game Rant publication.",
+      "sources": [
+        "https://www.valnetinc.com/en/gaming"
+      ]
+    },
+    "polygon": {
+      "type": "company",
+      "party": "Valnet",
+      "date": "2025",
+      "note": "Valnet acquired Polygon, including its gaming coverage and video business.",
+      "sources": [
+        "https://www.valnetinc.com/en/polygon"
+      ]
+    },
+    "tech": {
+      "type": "company",
+      "party": "Valnet",
+      "date": "",
+      "note": "This channel represents a brand in the Valnet portfolio.",
+      "sources": [
+        "https://www.valnetinc.com/en/technology"
+      ]
+    },
+    "cars": {
+      "type": "company",
+      "party": "Valnet",
+      "date": "",
+      "note": "This channel represents a brand in the Valnet portfolio.",
+      "sources": [
+        "https://www.valnetinc.com/en/hotcars"
+      ]
+    },
+    "things": {
+      "type": "company",
+      "party": "Valnet",
+      "date": "",
+      "note": "This channel represents a brand in the Valnet portfolio.",
+      "sources": [
+        "https://www.valnetinc.com/en/thethings"
+      ]
+    },
+    "rich": {
+      "type": "company",
+      "party": "Valnet",
+      "date": "",
+      "note": "This channel represents a brand in the Valnet portfolio.",
+      "sources": [
+        "https://www.valnetinc.com/en/therichest"
+      ]
+    },
+    "sport": {
+      "type": "company",
+      "party": "Valnet",
+      "date": "",
+      "note": "This channel represents a brand in the Valnet portfolio.",
+      "sources": [
+        "https://www.valnetinc.com/en/thesportster"
+      ]
+    },
+    "future": {
+      "type": "company",
+      "party": "Future plc",
+      "date": "",
+      "note": "This channel represents a brand in the Future plc portfolio.",
+      "sources": [
+        "https://futureplc.com/brands/tech/",
+        "https://futureplc.com/brands/gaming-entertainment/",
+        "https://futureplc.com/news/openai-and-future-renew-strategic-partnership-on-specialist-content/"
+      ]
+    },
+    "vox": {
+      "type": "company",
+      "party": "Vox Media",
+      "date": "",
+      "note": "This channel represents a brand in the Vox Media portfolio.",
+      "sources": [
+        "https://corp.voxmedia.com/"
+      ]
+    },
+    "conde": {
+      "type": "company",
+      "party": "Condé Nast",
+      "date": "",
+      "note": "This channel represents a brand in the Condé Nast portfolio.",
+      "sources": [
+        "https://www.condenast.com/brands",
+        "https://www.condenast.com/about"
+      ]
+    },
+    "hearst": {
+      "type": "company",
+      "party": "Hearst Magazines",
+      "date": "US editions",
+      "note": "Hearst publishes the US edition of this brand. International rights may differ.",
+      "sources": [
+        "https://careers.hearst.com/magazines/us",
+        "https://www.hearst.com/magazines"
+      ]
+    },
+    "people": {
+      "type": "company",
+      "party": "People Inc.",
+      "date": "31 Jul 2025",
+      "note": "The publisher listed this brand when it changed its name from Dotdash Meredith to People Inc.",
+      "sources": [
+        "https://news.people.inc/2025-07-31-Dotdash-Meredith-is-now-People-Inc"
+      ]
+    },
+    "springer": {
+      "type": "company",
+      "party": "Axel Springer",
+      "date": "2015",
+      "note": "Axel Springer acquired Business Insider, the publisher behind this channel.",
+      "sources": [
+        "https://www.axelspringer.com/en/press-release/leading-digital-publisher-axel-springer-acquires-business-insider",
+        "https://www.axelspringer.com/en/inside/babette-cyrek-in-the-spotlight-how-axel-springer-lives-inclusion"
+      ]
+    },
+    "disney": {
+      "type": "company",
+      "party": "The Walt Disney Company",
+      "date": "",
+      "note": "This channel represents a brand in the The Walt Disney Company portfolio.",
+      "sources": [
+        "https://thewaltdisneycompany.com/about/",
+        "https://thewaltdisneycompany.com/leadership/alan-bergman/"
+      ]
+    },
+    "disneytv": {
+      "type": "company",
+      "party": "Disney Entertainment Television",
+      "date": "",
+      "note": "This channel represents a brand in the Disney Entertainment Television portfolio.",
+      "sources": [
+        "https://thewaltdisneycompany.com/leadership/debra-oconnell/",
+        "https://thewaltdisneycompany.com/about/"
+      ]
+    },
+    "natgeo": {
+      "type": "company",
+      "party": "National Geographic Partners",
+      "date": "Joint venture",
+      "note": "Disney operates National Geographic in partnership with the National Geographic Society.",
+      "sources": [
+        "https://thewaltdisneycompany.com/about/",
+        "https://www.nationalgeographic.org/about/story"
+      ]
+    },
+    "abc": {
+      "type": "company",
+      "party": "Disney → ABC Owned Television Stations",
+      "date": "",
+      "note": "This channel belongs to an ABC-owned station. Independently owned affiliates are excluded.",
+      "sources": [
+        "https://abcotvs.com/index.html",
+        "https://thewaltdisneycompany.com/leadership/debra-oconnell/"
+      ]
+    },
+    "espn": {
+      "type": "company",
+      "party": "ESPN → Disney",
+      "date": "",
+      "note": "ESPN is a Disney business with other shareholders. This entry makes no claim of sole ownership.",
+      "sources": [
+        "https://thewaltdisneycompany.com/about/"
+      ]
+    },
+    "nbc": {
+      "type": "company",
+      "party": "NBCUniversal",
+      "date": "",
+      "note": "This channel represents a brand in the NBCUniversal portfolio.",
+      "sources": [
+        "https://www.nbcuniversal.com/brands",
+        "https://www.nbcuniversal.com/about"
+      ]
+    },
+    "nbclocal": {
+      "type": "company",
+      "party": "NBCUniversal Local",
+      "date": "",
+      "note": "This channel represents an NBC-owned station.",
+      "sources": [
+        "https://www.nbcuniversal.com/article/comcast-nbcuniversal-nbcuniversal-local-award-25m-80-nonprofits-nbc-and-telemundo-owned-stations",
+        "https://www.nbcuniversal.com/about"
+      ]
+    },
+    "versant": {
+      "type": "company",
+      "party": "Versant",
+      "date": "2 Jan 2026",
+      "note": "This brand became part of Versant when the business separated from Comcast.",
+      "sources": [
+        "https://www.versantmedia.com/about",
+        "https://investors.versantmedia.com/static-files/4cbc3115-42c1-4a90-9198-d3d34c58f6bf#page=10"
+      ]
+    },
+    "aetv": {
+      "type": "company",
+      "party": "A+E Networks",
+      "date": "",
+      "note": "This channel represents a brand in the A+E Networks portfolio.",
+      "sources": [
+        "https://belong.aenetworks.com/"
+      ]
+    },
+    "skydance": {
+      "type": "company",
+      "party": "Skydance Corporation",
+      "date": "",
+      "note": "This channel represents a brand in the Skydance Corporation portfolio.",
+      "sources": [
+        "https://www.prnewswire.com/news-releases/skydance-declares-quarterly-cash-dividend-302968516.html",
+        "https://www.prnewswire.com/news-releases/paramount-completes-acquisition-of-warner-bros-discovery-creating-a-new-global-entertainment-leader-skydance-302899765.html"
+      ]
+    },
+    "cbs": {
+      "type": "company",
+      "party": "CBS → Skydance",
+      "date": "",
+      "note": "CBS identifies this station as owned and operated by the network.",
+      "sources": [
+        "https://www.cbsnews.com/news/cbs-tv-stations-affiliates/",
+        "https://www.prnewswire.com/news-releases/skydance-declares-quarterly-cash-dividend-302968516.html"
+      ]
+    },
+    "wbd": {
+      "type": "company",
+      "party": "Warner Bros. Discovery → Skydance",
+      "date": "6 Oct 2026",
+      "note": "Paramount completed its acquisition of Warner Bros. Discovery. The combined company took the name Skydance Corporation.",
+      "sources": [
+        "https://www.prnewswire.com/news-releases/paramount-completes-acquisition-of-warner-bros-discovery-creating-a-new-global-entertainment-leader-skydance-302899765.html",
+        "https://www.prnewswire.com/news-releases/warner-bros-discovery-reports-first-quarter-2026-results-302764570.html",
+        "https://www.prnewswire.com/news-releases/skydance-declares-quarterly-cash-dividend-302968516.html"
+      ]
+    },
+    "pmc": {
+      "type": "company",
+      "party": "Penske Media Corporation",
+      "date": "",
+      "note": "This channel represents a brand in the Penske Media Corporation portfolio.",
+      "sources": [
+        "https://www.pmc.com/news"
+      ]
+    },
+    "static": {
+      "type": "company",
+      "party": "Static Media",
+      "date": "",
+      "note": "Static Media lists this publication among the brands it operates. The relationship is at the publisher level.",
+      "sources": [
+        "https://www.static.com/terms",
+        "https://www.static.com/"
+      ]
+    },
+    "recurrent": {
+      "type": "company",
+      "party": "Recurrent Ventures",
+      "date": "2021",
+      "note": "Recurrent identified this publication as part of its portfolio in 2021.",
+      "sources": [
+        "https://recurrent.io/recurrent-ventures-named-the-new-parent-company-of-popular-science-the-drive-domino-field-stream-and-other-brands/",
+        "https://recurrent.io/brands/outdoor-life/",
+        "https://recurrent.io/our-brands/"
+      ]
+    },
+    "axel": {
+      "type": "company",
+      "party": "Axel Springer",
+      "date": "",
+      "note": "This channel represents a brand in the Axel Springer portfolio.",
+      "sources": [
+        "https://www.axelspringer.com/en/inside/babette-cyrek-in-the-spotlight-how-axel-springer-lives-inclusion"
+      ]
+    }
+  },
+  "channels": [
+    {
+      "id": "UCBXNpF6k2n8dsI6nBH8q4sQ",
+      "handle": "@123GO_",
+      "name": "123 GO!",
+      "refs": [
+        "soul"
+      ]
+    },
+    {
+      "id": "UC2-BeLxzUBSs0uSrmzWhJuQ",
+      "handle": "@20thCenturyStudios",
+      "name": "20th Century Studios",
+      "refs": [
+        "disney"
+      ]
+    },
+    {
+      "id": "UC295-Dw_tDNtZXFeAPAW6Aw",
+      "handle": "@5MinuteCraftsYouTube",
+      "name": "5-Minute Crafts",
+      "refs": [
+        "soul"
+      ]
+    },
+    {
+      "id": "UC2etEuPIfohP4P53wM0KImA",
+      "handle": "@5MinuteCraftsDIY",
+      "name": "5-Minute Crafts DIY",
+      "refs": [
+        "soul"
+      ]
+    },
+    {
+      "id": "UC63mNFJR8EAb8wAIJwoCmTA",
+      "handle": "@5MinuteCraftsFAMILY",
+      "name": "5-Minute Crafts FAMILY",
+      "refs": [
+        "soul"
+      ]
+    },
+    {
+      "id": "UC57XAjJ04TY8gNxOWf-Sy0Q",
+      "handle": "@5MinuteCraftsPLAY",
+      "name": "5-Minute Crafts PLAY",
+      "refs": [
+        "soul"
+      ]
+    },
+    {
+      "id": "UC1SaV8cJ5u5U9iEZS6QRbpg",
+      "handle": "@5MinuteCraftsTEENS",
+      "name": "5-Minute Crafts TEENS",
+      "refs": [
+        "soul"
+      ]
+    },
+    {
+      "id": "UCsN32BtMd0IoByjJRNF12cw",
+      "handle": "@60minutes",
+      "name": "60 Minutes",
+      "refs": [
+        "skydance"
+      ]
+    },
+    {
+      "id": "UCNIFiHaLZkYASaWDdkC1njg",
+      "handle": "@AETV",
+      "name": "A&E",
+      "refs": [
+        "aetv"
+      ]
+    },
+    {
+      "id": "UC_IpSl6O_-IRAA6fiNs05Gg",
+      "handle": "@ABC",
+      "name": "ABC",
+      "refs": [
+        "disneytv"
+      ]
+    },
+    {
+      "id": "UC_vFLohxs5PkAxlk7Y6jEtw",
+      "handle": "@ABC7Chicago",
+      "name": "ABC 7 Chicago",
+      "refs": [
+        "abc"
+      ]
+    },
+    {
+      "id": "UCBi2mrWuNuyYy4gbM6fU18Q",
+      "handle": "@ABCNews",
+      "name": "ABC News",
+      "refs": [
+        "disneytv"
+      ]
+    },
+    {
+      "id": "UCDmNmxF3ZVMeGyvWE9tOqPQ",
+      "handle": "@ABC13Houston",
+      "name": "ABC13 Houston",
+      "refs": [
+        "abc"
+      ]
+    },
+    {
+      "id": "UCVxBA3Cbu3pm8w8gEIoMEog",
+      "handle": "@ABC7",
+      "name": "ABC7",
+      "refs": [
+        "abc"
+      ]
+    },
+    {
+      "id": "UCYUbNjkuE4lsr2v1Id2O1oA",
+      "handle": "@abc7news",
+      "name": "ABC7 News Bay Area",
+      "refs": [
+        "abc"
+      ]
+    },
+    {
+      "id": "UC4tAgeVdaNB5vD_mBoxg50w",
+      "handle": "@allrecipes",
+      "name": "Allrecipes",
+      "refs": [
+        "people"
+      ]
+    },
+    {
+      "id": "UCb0tMboxhHE8Jx6-nhJmRPw",
+      "handle": "@Allure",
+      "name": "Allure",
+      "refs": [
+        "conde"
+      ]
+    },
+    {
+      "id": "UC7V6hW6xqPAiUfataAZZtWA",
+      "handle": "@AndroidPolice",
+      "name": "Android Police",
+      "refs": [
+        "tech"
+      ]
+    },
+    {
+      "id": "UCkEBDbzLyH-LbB2FgMoSMaQ",
+      "handle": "@animalplanet",
+      "name": "Animal Planet",
+      "refs": [
+        "wbd"
+      ]
+    },
+    {
+      "id": "UCzYfz8uibvnB7Yc1LjePi4g",
+      "handle": "@Aphmau",
+      "name": "Aphmau",
+      "refs": [
+        "spotter"
+      ]
+    },
+    {
+      "id": "UC-9b7aDP6ZN0coj9-xFnrtw",
+      "handle": "@astrumspace",
+      "name": "Astrum",
+      "refs": [
+        "astrum"
+      ]
+    },
+    {
+      "id": "UCzrMFWFWPou9RCMufXwWdDg",
+      "handle": "@AvocadoCouple",
+      "name": "Avocado Couple I Crazy Comics",
+      "refs": [
+        "soul"
+      ]
+    },
+    {
+      "id": "UCsVcseUYbYjldc-XgcsiEbg",
+      "handle": "@Billboard",
+      "name": "Billboard",
+      "refs": [
+        "pmc"
+      ]
+    },
+    {
+      "id": "UC5PYHgAzJ1wLEidB58SK6Xw",
+      "handle": "@Blippi",
+      "name": "Blippi - Educational Videos for Kids",
+      "refs": [
+        "moonbug"
+      ]
+    },
+    {
+      "id": "UCbpMy0Fg74eXXkvxJrtEn3w",
+      "handle": "@bonappetit",
+      "name": "Bon Appétit",
+      "refs": [
+        "conde"
+      ]
+    },
+    {
+      "id": "UCjSKDpYQkGS005Vf13NAe8A",
+      "handle": "@bravo",
+      "name": "Bravo",
+      "refs": [
+        "nbc"
+      ]
+    },
+    {
+      "id": "UC4rlAVgAK0SGk-yTfe48Qpw",
+      "handle": "@BRIGHTSIDEOFFICIAL",
+      "name": "BRIGHT SIDE",
+      "refs": [
+        "soul"
+      ]
+    },
+    {
+      "id": "UCcyq283he07B7_KUX07mmtA",
+      "handle": "@BusinessInsider",
+      "name": "Business Insider",
+      "refs": [
+        "springer"
+      ]
+    },
+    {
+      "id": "UCOqhTsqySBCBTy571GArcXg",
+      "handle": "@caranddriver",
+      "name": "Car and Driver",
+      "refs": [
+        "hearst"
+      ]
+    },
+    {
+      "id": "UCMsgXPD3wzzt8RxHJmXH7hQ",
+      "handle": "@cartoonnetwork",
+      "name": "Cartoon Network",
+      "refs": [
+        "wbd"
+      ]
+    },
+    {
+      "id": "UCGydrkfIhUDNCotYQI8TJhA",
+      "handle": "@cartoonnetworkuk",
+      "name": "Cartoon Network UK",
+      "refs": [
+        "wbd"
+      ]
+    },
+    {
+      "id": "UCuCk_7b2_4uSr6y5hFmjuMQ",
+      "handle": "@cbr",
+      "name": "CBR",
+      "refs": [
+        "screen"
+      ]
+    },
+    {
+      "id": "UClzCn8DxRSCuMFv_WfzkcrQ",
+      "handle": "@CBS",
+      "name": "CBS",
+      "refs": [
+        "skydance"
+      ]
+    },
+    {
+      "id": "UCi4fcBVyo4CAnmdgXeO-NvA",
+      "handle": "@cbsboston",
+      "name": "CBS Boston",
+      "refs": [
+        "cbs"
+      ]
+    },
+    {
+      "id": "UCkBS_xU1WQ7FVsDoQ_OPeDg",
+      "handle": "@CBSChicago",
+      "name": "CBS Chicago",
+      "refs": [
+        "cbs"
+      ]
+    },
+    {
+      "id": "UC_-gT7OYiRCK9Sp8SIv9WgQ",
+      "handle": "@cbscolorado",
+      "name": "CBS Colorado",
+      "refs": [
+        "cbs"
+      ]
+    },
+    {
+      "id": "UCkH1uDkyuO9sVjSqdqBygOg",
+      "handle": "@CBSLA",
+      "name": "CBS LA",
+      "refs": [
+        "cbs"
+      ]
+    },
+    {
+      "id": "UCXJryYh6xcW5iEeJGzK191A",
+      "handle": "@CBSMiami",
+      "name": "CBS Miami",
+      "refs": [
+        "cbs"
+      ]
+    },
+    {
+      "id": "UC-SJ6nODDmufqBzPBwCvYvQ",
+      "handle": "@CBSMornings",
+      "name": "CBS Mornings",
+      "refs": [
+        "skydance"
+      ]
+    },
+    {
+      "id": "UCNZyLULUQBp5e9Q1cKtvk6Q",
+      "handle": "@CBSNewYork",
+      "name": "CBS New York",
+      "refs": [
+        "cbs"
+      ]
+    },
+    {
+      "id": "UC8p1vwvWtl6T73JiExfWs1g",
+      "handle": "@CBSNews",
+      "name": "CBS News",
+      "refs": [
+        "skydance"
+      ]
+    },
+    {
+      "id": "UCVuFPbAjTi3mqpH-0veJRWg",
+      "handle": "@cbsphiladelphia",
+      "name": "CBS Philadelphia",
+      "refs": [
+        "cbs"
+      ]
+    },
+    {
+      "id": "UCja8sZ2T4ylIqjggA1Zuukg",
+      "handle": "@CBSSports",
+      "name": "CBS Sports",
+      "refs": [
+        "skydance"
+      ]
+    },
+    {
+      "id": "UCET00YnetHT7tOpu12v8jxg",
+      "handle": "@cbssportsgolazo",
+      "name": "CBS Sports Golazo",
+      "refs": [
+        "skydance"
+      ]
+    },
+    {
+      "id": "UCVT1tPkR-fUVlO652EcO3ow",
+      "handle": "@CBSSundayMorning",
+      "name": "CBS Sunday Morning",
+      "refs": [
+        "skydance"
+      ]
+    },
+    {
+      "id": "UCI9dGhdza3qupiV0mVNO97A",
+      "handle": "@chowhound",
+      "name": "Chowhound",
+      "refs": [
+        "static"
+      ]
+    },
+    {
+      "id": "UCvJJ_dzjViJCoLf5uKUTwoA",
+      "handle": "@CNBC",
+      "name": "CNBC",
+      "refs": [
+        "versant"
+      ]
+    },
+    {
+      "id": "UCupvZG-5ko_eiXAupbDfxWw",
+      "handle": "@CNN",
+      "name": "CNN",
+      "refs": [
+        "wbd"
+      ]
+    },
+    {
+      "id": "UCTOoRgpHTjAQPk6Ak70u-pA",
+      "handle": "@CNN10",
+      "name": "CNN 10",
+      "refs": [
+        "wbd"
+      ]
+    },
+    {
+      "id": "UCe-4xQosMQGkIA8mT4sR98Q",
+      "handle": "@CNNBusiness",
+      "name": "CNN Business",
+      "refs": [
+        "wbd"
+      ]
+    },
+    {
+      "id": "UCbCmjCuTUZos6Inko4u57UQ",
+      "handle": "@CoComelon",
+      "name": "Cocomelon - Nursery Rhymes",
+      "refs": [
+        "moonbug"
+      ]
+    },
+    {
+      "id": "UC5hX0jtOEAobccb2dvSnYbw",
+      "handle": "@ColliderVideo",
+      "name": "Collider",
+      "refs": [
+        "screen"
+      ]
+    },
+    {
+      "id": "UCUsN5ZwHx2kILm84-jPDeXw",
+      "handle": "@ComedyCentral",
+      "name": "Comedy Central",
+      "refs": [
+        "skydance"
+      ]
+    },
+    {
+      "id": "UC4LADtN8xwppFydHUB1s5uA",
+      "handle": "@cosmopolitan",
+      "name": "Cosmopolitan",
+      "refs": [
+        "hearst"
+      ]
+    },
+    {
+      "id": "UC6pGDc4bFGD1_36IKv3FnYg",
+      "handle": "@crunchyroll",
+      "name": "Crunchyroll",
+      "refs": [
+        "sony"
+      ]
+    },
+    {
+      "id": "UC0fTbhgouDMneMzSluKaXAA",
+      "handle": "@Deadline",
+      "name": "Deadline Hollywood",
+      "refs": [
+        "pmc"
+      ]
+    },
+    {
+      "id": "UCWMl6Xw3M37ti_C964vmYvg",
+      "handle": "@delish",
+      "name": "Delish",
+      "refs": [
+        "hearst"
+      ]
+    },
+    {
+      "id": "UCqOoboPm3uhY_YXhvhmL-WA",
+      "handle": "@discovery",
+      "name": "Discovery",
+      "refs": [
+        "wbd"
+      ]
+    },
+    {
+      "id": "UC_5niPa-d35gg88HaS7RrIw",
+      "handle": "@Disney",
+      "name": "Disney",
+      "refs": [
+        "disney"
+      ]
+    },
+    {
+      "id": "UCktaw9L-f65LzUUdjmCFkbQ",
+      "handle": "@disneychannel",
+      "name": "Disney Channel",
+      "refs": [
+        "disneytv"
+      ]
+    },
+    {
+      "id": "UC_Ucb4QsP0Mvg3qwP6ubpbw",
+      "handle": "@DisneyChannelAfrica",
+      "name": "Disney Channel Africa",
+      "refs": [
+        "disneytv"
+      ]
+    },
+    {
+      "id": "UC8_U5UgvlckScAlagxWi_uQ",
+      "handle": "@disneychannelasia",
+      "name": "Disney Channel Asia",
+      "refs": [
+        "disneytv"
+      ]
+    },
+    {
+      "id": "UCayRpbmAiiuU50OpDPVSjwA",
+      "handle": "@disneychannelES",
+      "name": "Disney Channel España",
+      "refs": [
+        "disneytv"
+      ]
+    },
+    {
+      "id": "UCNcdbMyA59zE-Vk668bKWOg",
+      "handle": "@disneyjr",
+      "name": "Disney Jr. ",
+      "refs": [
+        "disneytv"
+      ]
+    },
+    {
+      "id": "UCIrgJInjLS2BhlHOMDW7v0g",
+      "handle": "@disneyplus",
+      "name": "Disney Plus",
+      "refs": [
+        "disney"
+      ]
+    },
+    {
+      "id": "UCfrLPVjIxAJzNFu_TsevXVw",
+      "handle": "@DisneyPlusFR",
+      "name": "Disney Plus FR",
+      "refs": [
+        "disney"
+      ]
+    },
+    {
+      "id": "UCApaSzvP6jM9rfs8UbcqD1g",
+      "handle": "@disneyplusbr",
+      "name": "Disney+ Brasil",
+      "refs": [
+        "disney"
+      ]
+    },
+    {
+      "id": "UCOJJq47ie4y0HC5hH4JSQ6w",
+      "handle": "@DisneyPlusDE",
+      "name": "Disney+ Deutschland",
+      "refs": [
+        "disney"
+      ]
+    },
+    {
+      "id": "UC1JAfFo5AJSlXITRAGguAOg",
+      "handle": "@disneypluses",
+      "name": "Disney+ España",
+      "refs": [
+        "disney"
+      ]
+    },
+    {
+      "id": "UCF6y68V96phFE4BJPIlAu0g",
+      "handle": "@DisneyPlusIT",
+      "name": "Disney+ Italia",
+      "refs": [
+        "disney"
+      ]
+    },
+    {
+      "id": "UC3uPK6zOTe0HOfcIkuzII0Q",
+      "handle": "@disneyplusla",
+      "name": "Disney+ Latinoamérica",
+      "refs": [
+        "disney"
+      ]
+    },
+    {
+      "id": "UCfkkdIRVHsrYSJjxpDnVrdA",
+      "handle": "@dominomagazine",
+      "name": "dominomagazine",
+      "refs": [
+        "recurrent"
+      ]
+    },
+    {
+      "id": "UCL6JmiMXKoXS6bpP1D3bk8g",
+      "handle": "@Donut",
+      "name": "Donut",
+      "refs": [
+        "donut"
+      ]
+    },
+    {
+      "id": "UCRijo3ddMTht_IHyNSNXpNQ",
+      "handle": "@dudeperfect",
+      "name": "Dude Perfect",
+      "refs": [
+        "spotter",
+        "dude"
+      ]
+    },
+    {
+      "id": "UCjDsbbzHgTrGc4Ff26TJtsA",
+      "handle": "@enews",
+      "name": "E! News",
+      "refs": [
+        "versant"
+      ]
+    },
+    {
+      "id": "UCRzPUBhXUZHclB7B5bURFXw",
+      "handle": "@eater",
+      "name": "Eater",
+      "refs": [
+        "pmc"
+      ]
+    },
+    {
+      "id": "UCV8Do0nwSrYP7lwPBS4LWpw",
+      "handle": "@ELLE",
+      "name": "ELLE",
+      "refs": [
+        "hearst"
+      ]
+    },
+    {
+      "id": "UClWCQNaggkMW7SDtS3BkEBg",
+      "handle": "@entertainmentweekly",
+      "name": "Entertainment Weekly",
+      "refs": [
+        "people"
+      ]
+    },
+    {
+      "id": "UCcjhYlL1WRBjKaJsMH_h7Lg",
+      "handle": "@epicurious",
+      "name": "Epicurious",
+      "refs": [
+        "conde"
+      ]
+    },
+    {
+      "id": "UCiWLfSweyRNmLpgEHekhoAg",
+      "handle": "@espn",
+      "name": "ESPN",
+      "refs": [
+        "espn"
+      ]
+    },
+    {
+      "id": "UCw5-xj3AKqEizC7MvHaIPqA",
+      "handle": "@espnbrasil",
+      "name": "ESPN Brasil",
+      "refs": [
+        "espn"
+      ]
+    },
+    {
+      "id": "UC08mnbiC4FykqpHqbEWgFcg",
+      "handle": "@espndeportes",
+      "name": "ESPN Deportes",
+      "refs": [
+        "espn"
+      ]
+    },
+    {
+      "id": "UCFmMw7yTuLTCuMhpZD5dVsg",
+      "handle": "@ESPNFans",
+      "name": "ESPN Fans",
+      "refs": [
+        "espn"
+      ]
+    },
+    {
+      "id": "UC6c1z7bA__85CIWZ_jpCK-Q",
+      "handle": "@ESPNFC",
+      "name": "ESPN FC",
+      "refs": [
+        "espn"
+      ]
+    },
+    {
+      "id": "UCO4AcsPKEkIqDmbeiZLfd1A",
+      "handle": "@ESPNMMA",
+      "name": "ESPN MMA",
+      "refs": [
+        "espn"
+      ]
+    },
+    {
+      "id": "UCLPVHOw25Eu8CCKTxL5TgCA",
+      "handle": "@esquire",
+      "name": "Esquire",
+      "refs": [
+        "hearst"
+      ]
+    },
+    {
+      "id": "UCciKycgzURdymx-GRSY2_dA",
+      "handle": "@eurogamer",
+      "name": "Eurogamer",
+      "refs": [
+        "ign"
+      ]
+    },
+    {
+      "id": "UCrlIS7z20CnVaCrMvdkig_g",
+      "handle": "@abc7NY",
+      "name": "Eyewitness News ABC7NY",
+      "refs": [
+        "abc"
+      ]
+    },
+    {
+      "id": "UCPDis9pjXuqyI7RYLJ-TTSA",
+      "handle": "@failarmy",
+      "name": "FailArmy",
+      "refs": [
+        "jukin"
+      ]
+    },
+    {
+      "id": "UCMawOL0n6QekxpuVanT_KRA",
+      "handle": "@Fandango",
+      "name": "Fandango",
+      "refs": [
+        "versant"
+      ]
+    },
+    {
+      "id": "UCODHrzPMGbNv67e84WDZhQQ",
+      "handle": "@fern-tv",
+      "name": "fern",
+      "refs": [
+        "fern"
+      ]
+    },
+    {
+      "id": "UCsBjURrPoezykLs9EqgamOA",
+      "handle": "@Fireship",
+      "name": "Fireship",
+      "refs": [
+        "coding"
+      ]
+    },
+    {
+      "id": "UCKH_4hkRSyUSHDIFMzlGCRA",
+      "handle": "@foodandwine",
+      "name": "FOOD & WINE",
+      "refs": [
+        "people"
+      ]
+    },
+    {
+      "id": "UC8Y-jrV8oR3s2Ix4viDkZtA",
+      "handle": "@FoodNetwork",
+      "name": "Food Network",
+      "refs": [
+        "wbd"
+      ]
+    },
+    {
+      "id": "UC2dIDJBf9W88PxGm-uHZPaQ",
+      "handle": "@FXNetworks",
+      "name": "FX Networks",
+      "refs": [
+        "disneytv"
+      ]
+    },
+    {
+      "id": "UCkZjsmAQnXfS-_5lwMiXKCQ",
+      "handle": "@GameRant",
+      "name": "GameRant",
+      "refs": [
+        "gamerant"
+      ]
+    },
+    {
+      "id": "UCbu2SsF-Or3Rsn3NxqODImw",
+      "handle": "@gamespot",
+      "name": "GameSpot",
+      "refs": [
+        "gamespot"
+      ]
+    },
+    {
+      "id": "UCUnRn1f78foyP26XGkRfWsA",
+      "handle": "@GameSpotTrailers",
+      "name": "GameSpot Trailers",
+      "refs": [
+        "gamespot"
+      ]
+    },
+    {
+      "id": "UCk2ipH2l8RvLG0dr-rsBiZw",
+      "handle": "@GamesRadar",
+      "name": "GamesRadar",
+      "refs": [
+        "future"
+      ]
+    },
+    {
+      "id": "UCILeM1qiIGTIfAxtap68wNg",
+      "handle": "@GAMINGbible",
+      "name": "GAMINGbible",
+      "refs": [
+        "lad"
+      ]
+    },
+    {
+      "id": "UCmeds0MLhjfkjD_5acPnFlQ",
+      "handle": "@GiantBomb",
+      "name": "Giant Bomb",
+      "refs": [
+        "bomb"
+      ]
+    },
+    {
+      "id": "UCY9eEaH19ulZmdusctU1ejA",
+      "handle": "@glamour",
+      "name": "Glamour",
+      "refs": [
+        "conde"
+      ]
+    },
+    {
+      "id": "UCxW1_hIpo3U7MWNbqzx9oXQ",
+      "handle": "@goldderby",
+      "name": "GoldDerby / Gold Derby",
+      "refs": [
+        "pmc"
+      ]
+    },
+    {
+      "id": "UC5igJFdBQVqg7hXFI7075OQ",
+      "handle": "@GolfChannel",
+      "name": "Golf Channel",
+      "refs": [
+        "versant"
+      ]
+    },
+    {
+      "id": "UC-a6wH804vbNhS_lTQNp7ZA",
+      "handle": "@goodhousekeeping",
+      "name": "Good Housekeeping",
+      "refs": [
+        "hearst"
+      ]
+    },
+    {
+      "id": "UCH1oRy1dINbMVp3UFWrKP0w",
+      "handle": "@GMA",
+      "name": "Good Morning America",
+      "refs": [
+        "disneytv"
+      ]
+    },
+    {
+      "id": "UCsEukrAd64fqA7FjwkmZ_Dw",
+      "handle": "@GQVideos",
+      "name": "GQ",
+      "refs": [
+        "conde"
+      ]
+    },
+    {
+      "id": "UCzsF1ghKHeif7AmTNlRYAzQ",
+      "handle": "@HarpersBazaar",
+      "name": "Harper's BAZAAR",
+      "refs": [
+        "hearst"
+      ]
+    },
+    {
+      "id": "UCVTQuK2CaWaTgSsoNkn5AiQ",
+      "handle": "@HBO",
+      "name": "HBO",
+      "refs": [
+        "wbd"
+      ]
+    },
+    {
+      "id": "UCX2M7xn-jMmq4KfX25TCTCA",
+      "handle": "@HBOBrasil",
+      "name": "HBO Brasil",
+      "refs": [
+        "wbd"
+      ]
+    },
+    {
+      "id": "UC7Hu5kbXt2F1OWhf1-390vQ",
+      "handle": "@hbolatam",
+      "name": "HBO Latinoamérica",
+      "refs": [
+        "wbd"
+      ]
+    },
+    {
+      "id": "UCx-KWLTKlB83hDI6UKECtJQ",
+      "handle": "@hbomax",
+      "name": "HBO Max",
+      "refs": [
+        "wbd"
+      ]
+    },
+    {
+      "id": "UCJTNWEdFKBJFBhKSRHHv3Mw",
+      "handle": "@HealthDigest",
+      "name": "Health Digest",
+      "refs": [
+        "static"
+      ]
+    },
+    {
+      "id": "UCkIR1fGlhdr5RQvxAEpj1SQ",
+      "handle": "@HelloSunshine",
+      "name": "Hello Sunshine",
+      "refs": [
+        "sunshine"
+      ]
+    },
+    {
+      "id": "UCBiuljj5uaUVHbnTAzfvutg",
+      "handle": "@HGTV",
+      "name": "HGTV",
+      "refs": [
+        "wbd"
+      ]
+    },
+    {
+      "id": "UC9MAhZQQd9egwWCxrwSIsJQ",
+      "handle": "@HISTORY",
+      "name": "HISTORY",
+      "refs": [
+        "aetv"
+      ]
+    },
+    {
+      "id": "UCZhoBe3gBhiKgfgP7ztAZfA",
+      "handle": "@hotcars",
+      "name": "HotCars",
+      "refs": [
+        "cars"
+      ]
+    },
+    {
+      "id": "UC4kByoh-4WdtcgXZer-0ELw",
+      "handle": "@housebeautiful",
+      "name": "House Beautiful",
+      "refs": [
+        "hearst"
+      ]
+    },
+    {
+      "id": "UCKy1dAqELo0zrOtPkf0eTMw",
+      "handle": "@IGN",
+      "name": "IGN",
+      "refs": [
+        "ign"
+      ]
+    },
+    {
+      "id": "UCWJ5MfdQZ6jXbF5gYuSAf5Q",
+      "handle": "@IGNMovieTrailers",
+      "name": "IGN Movie Trailers",
+      "refs": [
+        "ign"
+      ]
+    },
+    {
+      "id": "UCedmzK8pHrU57erP9_oYNJg",
+      "handle": "@IGNNews",
+      "name": "IGN News",
+      "refs": [
+        "ign"
+      ]
+    },
+    {
+      "id": "UCtHwCi9Em8nWcpyF4z3aTNw",
+      "handle": "@indiewire",
+      "name": "IndieWire",
+      "refs": [
+        "pmc"
+      ]
+    },
+    {
+      "id": "UCHJuQZuzapBh-CuhRYxIZrg",
+      "handle": "@Insider",
+      "name": "Insider",
+      "refs": [
+        "springer"
+      ]
+    },
+    {
+      "id": "UCj6iVt0NLGyj406r2kD161g",
+      "handle": "@InStyle",
+      "name": "InStyle",
+      "refs": [
+        "people"
+      ]
+    },
+    {
+      "id": "UCvHhQJcsnDEoVMZWA5xnRZA",
+      "handle": "@LaLaLife",
+      "name": "La La Life",
+      "refs": [
+        "soul"
+      ]
+    },
+    {
+      "id": "UCZpyU2YZa3i2bnrSFrvJ5OA",
+      "handle": "@LADbible",
+      "name": "LADbible Originals",
+      "refs": [
+        "lad"
+      ]
+    },
+    {
+      "id": "UCVTyTA7-g9nopHeHbeuvpRA",
+      "handle": "@LateNightSeth",
+      "name": "Late Night with Seth Meyers",
+      "refs": [
+        "nbc"
+      ]
+    },
+    {
+      "id": "UCpYF_3dMxbTukeCG2GsgPbA",
+      "handle": "@Lifetime",
+      "name": "Lifetime",
+      "refs": [
+        "aetv"
+      ]
+    },
+    {
+      "id": "UCJplp5SjeGSdVdwsfb9Q7lQ",
+      "handle": "@LikeNastyaofficial",
+      "name": "Like Nastya",
+      "refs": [
+        "spotter"
+      ]
+    },
+    {
+      "id": "UCKAqou7V9FAWXpZd9xtOg3Q",
+      "handle": "@LittleBabyBum",
+      "name": "Little Baby Bum - Nursery Rhymes & Kids Songs",
+      "refs": [
+        "moonbug"
+      ]
+    },
+    {
+      "id": "UCP1iRaFlS5EYjJBryFV9JPw",
+      "handle": "@Looper",
+      "name": "Looper",
+      "refs": [
+        "static"
+      ]
+    },
+    {
+      "id": "UCfXdejDvNviqilmJ9DvGuow",
+      "handle": "@MakeUseOf",
+      "name": "MakeUseOf",
+      "refs": [
+        "tech"
+      ]
+    },
+    {
+      "id": "UCvC4D8onUfXzvjTOM-dBfEA",
+      "handle": "@marvel",
+      "name": "Marvel Entertainment",
+      "refs": [
+        "disney"
+      ]
+    },
+    {
+      "id": "UC8LEXZO4hjzVk6wO3G9pJyQ",
+      "handle": "@MarvelLatino",
+      "name": "Marvel Latinoamérica Oficial",
+      "refs": [
+        "disney"
+      ]
+    },
+    {
+      "id": "UCM-jlCRlsC59Pq5oXa61CzA",
+      "handle": "@MarvelUK",
+      "name": "Marvel UK",
+      "refs": [
+        "disney"
+      ]
+    },
+    {
+      "id": "UCwJfDTNqtM5n-dQBfuuHzYw",
+      "handle": "@menshealthmag",
+      "name": "Men's Health",
+      "refs": [
+        "hearst"
+      ]
+    },
+    {
+      "id": "UCTbcSRduRJJTMaQhUVqywRw",
+      "handle": "@MentourNow",
+      "name": "Mentour Now!",
+      "refs": [
+        "mentour"
+      ]
+    },
+    {
+      "id": "UCwpHKudUkP5tNgmMdexB3ow",
+      "handle": "@MentourPilot",
+      "name": "Mentour Pilot",
+      "refs": [
+        "mentour"
+      ]
+    },
+    {
+      "id": "UCIBGTfBKee0lM8sJp4TOgUg",
+      "handle": "@MorningBrew",
+      "name": "Morning Brew",
+      "refs": [
+        "axel"
+      ]
+    },
+    {
+      "id": "UC5Ti4_DVp7LW34PjEwB13Xg",
+      "handle": "@Morphle",
+      "name": "Morphle TV",
+      "refs": [
+        "moonbug"
+      ]
+    },
+    {
+      "id": "UC3gNmTGu-TTbFPpfSs5kNkg",
+      "handle": "@MOVIECLIPS",
+      "name": "Movieclips",
+      "refs": [
+        "versant"
+      ]
+    },
+    {
+      "id": "UCkTtNUjvPcSc50HyO7sBtxg",
+      "handle": "@movieweb",
+      "name": "MovieWeb",
+      "refs": [
+        "screen"
+      ]
+    },
+    {
+      "id": "UCX6OQ3DkcsbYNE6H8uQQuVA",
+      "handle": "@MrBeast",
+      "name": "MrBeast",
+      "refs": [
+        "spotter"
+      ]
+    },
+    {
+      "id": "UCaXkIU1QidjPwiAYu6GcHjg",
+      "handle": "@msnow",
+      "name": "MS NOW",
+      "refs": [
+        "versant"
+      ]
+    },
+    {
+      "id": "UCxAICW_LdkfFYwTqTHHE0vg",
+      "handle": "@MTV",
+      "name": "MTV",
+      "refs": [
+        "skydance"
+      ]
+    },
+    {
+      "id": "UCuwUfM8E79h2sqp34Fut6kw",
+      "handle": "@MTVUK",
+      "name": "MTV UK",
+      "refs": [
+        "skydance"
+      ]
+    },
+    {
+      "id": "UCDPk9MG2RexnOMGTD-YnSnA",
+      "handle": "@NatGeoAnimals",
+      "name": "Nat Geo Animals",
+      "refs": [
+        "natgeo"
+      ]
+    },
+    {
+      "id": "UCpVm7bg6pXKo1Pr6k5kxG9A",
+      "handle": "@NatGeo",
+      "name": "National Geographic",
+      "refs": [
+        "natgeo"
+      ]
+    },
+    {
+      "id": "UCD6YjjeAJQiT9ytdM2R8BeQ",
+      "handle": "@natgeoindia",
+      "name": "National Geographic India",
+      "refs": [
+        "natgeo"
+      ]
+    },
+    {
+      "id": "UCnmlG_YzRYzWzJbW2oDn_ow",
+      "handle": "@NatGeoLA",
+      "name": "National Geographic Latinoamérica",
+      "refs": [
+        "natgeo"
+      ]
+    },
+    {
+      "id": "UCVSSpcmZD2PwPBqb8yKQKBA",
+      "handle": "@nbaonespn",
+      "name": "NBA on ESPN",
+      "refs": [
+        "espn"
+      ]
+    },
+    {
+      "id": "UCccjdJEay2hpb5scz61zY6Q",
+      "handle": "@NBC",
+      "name": "NBC",
+      "refs": [
+        "nbc"
+      ]
+    },
+    {
+      "id": "UCmKKVuZrBfSGiuvtOuipoDA",
+      "handle": "@NBCBayArea",
+      "name": "NBC Bay Area",
+      "refs": [
+        "nbclocal"
+      ]
+    },
+    {
+      "id": "UCL9C44BZd_8hRa9OPMjIpMg",
+      "handle": "@NBCChicago",
+      "name": "NBC Chicago",
+      "refs": [
+        "nbclocal"
+      ]
+    },
+    {
+      "id": "UC_0RDXvWZPaveq0fcYZhE6A",
+      "handle": "@nbcdfw",
+      "name": "NBC DFW",
+      "refs": [
+        "nbclocal"
+      ]
+    },
+    {
+      "id": "UCxCfoSInadl-4i3F70zDt1A",
+      "handle": "@NBCNewYork",
+      "name": "NBC New York",
+      "refs": [
+        "nbclocal"
+      ]
+    },
+    {
+      "id": "UCeY0bbntWzzVIaj2z3QigXg",
+      "handle": "@NBCNews",
+      "name": "NBC News",
+      "refs": [
+        "nbc"
+      ]
+    },
+    {
+      "id": "UCqZQlzSHbVJrwrn5XvzrzcA",
+      "handle": "@NBCSports",
+      "name": "NBC Sports",
+      "refs": [
+        "nbc"
+      ]
+    },
+    {
+      "id": "UC1VKVKhJLc7PjdPPVxTDk0Q",
+      "handle": "@nbcwashington",
+      "name": "NBC4 Washington",
+      "refs": [
+        "nbclocal"
+      ]
+    },
+    {
+      "id": "UCSWoppsVL0TLxFQ2qP_DLqQ",
+      "handle": "@NBCLA",
+      "name": "NBCLA",
+      "refs": [
+        "nbclocal"
+      ]
+    },
+    {
+      "id": "UCJNMUA0J-hgaTmiNEYZf2Jw",
+      "handle": "@NewYorkMagazine",
+      "name": "New York Magazine",
+      "refs": [
+        "vox"
+      ]
+    },
+    {
+      "id": "UCUe6ZpY6TJ0no8jI4l2iLxw",
+      "handle": "@nickjr",
+      "name": "Nick Jr.",
+      "refs": [
+        "skydance"
+      ]
+    },
+    {
+      "id": "UC5M_h2S8Ldoc9M6f7B-_m6A",
+      "handle": "@Nickelodeon",
+      "name": "Nickelodeon",
+      "refs": [
+        "skydance"
+      ]
+    },
+    {
+      "id": "UCHiceVclOIFCgAcveITRLLw",
+      "handle": "@NickelodeonUK",
+      "name": "Nickelodeon UK",
+      "refs": [
+        "skydance"
+      ]
+    },
+    {
+      "id": "UC1DGpYiEiqBrQtYXFbLhMVQ",
+      "handle": "@NickiSwift",
+      "name": "Nicki Swift",
+      "refs": [
+        "static"
+      ]
+    },
+    {
+      "id": "UCjzIC1UPbpBmd65-qWcptEg",
+      "handle": "@outdoorlife",
+      "name": "Outdoor Life",
+      "refs": [
+        "recurrent"
+      ]
+    },
+    {
+      "id": "UCgChUBhjz676-JXJNF_yjig",
+      "handle": "@ParamountNetwork",
+      "name": "Paramount Network",
+      "refs": [
+        "skydance"
+      ]
+    },
+    {
+      "id": "UCF9imwPMSGz4Vq1NiTWCC7g",
+      "handle": "@paramountpictures",
+      "name": "Paramount Pictures",
+      "refs": [
+        "skydance"
+      ]
+    },
+    {
+      "id": "UCrRttZIypNTA1Mrfwo745Sg",
+      "handle": "@paramountplus",
+      "name": "Paramount Plus",
+      "refs": [
+        "skydance"
+      ]
+    },
+    {
+      "id": "UCgaPRP68bbyHnfkPhWWBrNw",
+      "handle": "@pcgamer",
+      "name": "PC Gamer",
+      "refs": [
+        "future"
+      ]
+    },
+    {
+      "id": "UCPgMAS8woHJ_o_OZdTR7kcQ",
+      "handle": "@peacock",
+      "name": "Peacock",
+      "refs": [
+        "nbc"
+      ]
+    },
+    {
+      "id": "UCGbQJy-531_5vfphay-rChQ",
+      "handle": "@People",
+      "name": "People",
+      "refs": [
+        "people"
+      ]
+    },
+    {
+      "id": "UCIJ0lLcABPdYGp7pRMGccAQ",
+      "handle": "@peopleareawesome",
+      "name": "People Are Awesome",
+      "refs": [
+        "jukin"
+      ]
+    },
+    {
+      "id": "UCHEf6T_gVq4tlW5i91ESiWg",
+      "handle": "@PeopleVsFood",
+      "name": "People Vs Food",
+      "refs": [
+        "react"
+      ]
+    },
+    {
+      "id": "UC7kI8WjpCfFoMSNDuRh_4lA",
+      "handle": "@pitchfork",
+      "name": "Pitchfork",
+      "refs": [
+        "conde"
+      ]
+    },
+    {
+      "id": "UC_IRYSp4auq7hKLvziWVH6w",
+      "handle": "@pixar",
+      "name": "Pixar",
+      "refs": [
+        "disney"
+      ]
+    },
+    {
+      "id": "UC5o3WrC46mHoVOnkmAo9h2g",
+      "handle": "@PlutoTV",
+      "name": "Pluto TV",
+      "refs": [
+        "skydance"
+      ]
+    },
+    {
+      "id": "UCO_vmeInQm5Z6dEZ6R5Kk0A",
+      "handle": "@Pocketnow",
+      "name": "Pocketnow",
+      "refs": [
+        "tech"
+      ]
+    },
+    {
+      "id": "UCgjtvMmHXbutALaw9XzRkAg",
+      "handle": "@POLITICO",
+      "name": "POLITICO",
+      "refs": [
+        "axel"
+      ]
+    },
+    {
+      "id": "UCuVxaQDraOja6xKidcmoufA",
+      "handle": "@polygon",
+      "name": "Polygon",
+      "refs": [
+        "polygon"
+      ]
+    },
+    {
+      "id": "UCkk2vs5EXLFUMuVyhy7oOMQ",
+      "handle": "@Popsugar",
+      "name": "Popsugar",
+      "refs": [
+        "pmc"
+      ]
+    },
+    {
+      "id": "UCeJ58YHmlgs5SBFWb8IzbsQ",
+      "handle": "@PopularMechanics",
+      "name": "Popular Mechanics",
+      "refs": [
+        "hearst"
+      ]
+    },
+    {
+      "id": "UCSwkELX52qCd-72ubE3lAcw",
+      "handle": "@popularscience",
+      "name": "Popular Science",
+      "refs": [
+        "recurrent"
+      ]
+    },
+    {
+      "id": "UC0v-tlzsn0QZwJnkiaUSJVQ",
+      "handle": "@React",
+      "name": "REACT",
+      "refs": [
+        "react"
+      ]
+    },
+    {
+      "id": "UCiNh73nU9grIPMhzxl38dwQ",
+      "handle": "@RoadandTrack",
+      "name": "RoadandTrack",
+      "refs": [
+        "hearst"
+      ]
+    },
+    {
+      "id": "UCad9XfyHa3dikbSSLyOiguQ",
+      "handle": "@robbreport",
+      "name": "Robb Report",
+      "refs": [
+        "pmc"
+      ]
+    },
+    {
+      "id": "UC-JblcinswY50lrUdSaRNEg",
+      "handle": "@rollingstone",
+      "name": "Rolling Stone",
+      "refs": [
+        "pmc"
+      ]
+    },
+    {
+      "id": "UCE0Wkd9Jcn2-TNo5G8bLQrA",
+      "handle": "@RottenTomatoes",
+      "name": "Rotten Tomatoes",
+      "refs": [
+        "versant"
+      ]
+    },
+    {
+      "id": "UCi8e0iOVk1fEOogdfu4YgfA",
+      "handle": "@RottenTomatoesTRAILERS",
+      "name": "Rotten Tomatoes Trailers",
+      "refs": [
+        "versant"
+      ]
+    },
+    {
+      "id": "UCqFzWxSCi39LnW1JKFR3efg",
+      "handle": "@SaturdayNightLive",
+      "name": "Saturday Night Live",
+      "refs": [
+        "nbc"
+      ]
+    },
+    {
+      "id": "UCvJiYiBUbw4tmpRSZT2r1Hw",
+      "handle": "@sciencechannel",
+      "name": "Science Channel",
+      "refs": [
+        "wbd"
+      ]
+    },
+    {
+      "id": "UCOpcACMWblDls9Z6GERVi1A",
+      "handle": "@screenjunkies",
+      "name": "Screen Junkies",
+      "refs": [
+        "junkies"
+      ]
+    },
+    {
+      "id": "UC2iUwfYi_1FCGGqhOUNx-iA",
+      "handle": "@ScreenRant",
+      "name": "ScreenRant",
+      "refs": [
+        "screen"
+      ]
+    },
+    {
+      "id": "UCor9rW6PgxSQ9vUPWQdnaYQ",
+      "handle": "@searchlightpictures",
+      "name": "SearchlightPictures",
+      "refs": [
+        "disney"
+      ]
+    },
+    {
+      "id": "UCGiSCVGNukLqv8hwpKCsQKQ",
+      "handle": "@self",
+      "name": "SELF",
+      "refs": [
+        "conde"
+      ]
+    },
+    {
+      "id": "UC510QYlOlKNyhy_zdQxnGYw",
+      "handle": "@Simplehistory",
+      "name": "Simple History",
+      "refs": [
+        "history"
+      ]
+    },
+    {
+      "id": "UCpzF-K_aKFdEXleDCvskqug",
+      "handle": "@SlashFilm",
+      "name": "SlashFilm",
+      "refs": [
+        "static"
+      ]
+    },
+    {
+      "id": "UCY30JRSgfhYXA6i6xX1erWg",
+      "handle": "@smosh",
+      "name": "Smosh",
+      "refs": [
+        "smosh",
+        "mythical"
+      ]
+    },
+    {
+      "id": "UCJ2ZDzMRgSrxmwphstrm8Ww",
+      "handle": "@SmoshGames",
+      "name": "Smosh Games",
+      "refs": [
+        "smosh",
+        "mythical"
+      ]
+    },
+    {
+      "id": "UCYJPby9DRCteedh5tfxVbrw",
+      "handle": "@smoshpit",
+      "name": "Smosh Pit",
+      "refs": [
+        "smosh",
+        "mythical"
+      ]
+    },
+    {
+      "id": "UCEyodonqP_80YrDvattntmw",
+      "handle": "@smoshcast",
+      "name": "SmoshCast",
+      "refs": [
+        "smosh",
+        "mythical"
+      ]
+    },
+    {
+      "id": "UCtYty94mQ6on0Q2oqD2erhg",
+      "handle": "@southernliving",
+      "name": "Southern Living",
+      "refs": [
+        "people"
+      ]
+    },
+    {
+      "id": "UChfrWzVNU6qN0690-7yLoiw",
+      "handle": "@SPORTbible",
+      "name": "SPORTbible",
+      "refs": [
+        "lad"
+      ]
+    },
+    {
+      "id": "UCZGYJFUizSax-yElQaFDp5Q",
+      "handle": "@StarWars",
+      "name": "Star Wars",
+      "refs": [
+        "disney"
+      ]
+    },
+    {
+      "id": "UCCWQ_UwBYZSHDUtkC1nTyXw",
+      "handle": "@StarWarsUK",
+      "name": "Star Wars UK",
+      "refs": [
+        "disney"
+      ]
+    },
+    {
+      "id": "UCeCfrca9s9gGaq4OEIiYz7w",
+      "handle": "@SVG",
+      "name": "SVG",
+      "refs": [
+        "static"
+      ]
+    },
+    {
+      "id": "UCJPIr8AiO0qwClbzH3HAAVA",
+      "handle": "@Syfy",
+      "name": "SYFY",
+      "refs": [
+        "versant"
+      ]
+    },
+    {
+      "id": "UCMPNQSisz7I3S3b1v7GsXXw",
+      "handle": "@TastingTable",
+      "name": "Tasting Table",
+      "refs": [
+        "static"
+      ]
+    },
+    {
+      "id": "UCgCudMsK-kxYxB2RgiS3bzQ",
+      "handle": "@TBS",
+      "name": "TBS",
+      "refs": [
+        "wbd"
+      ]
+    },
+    {
+      "id": "UCAY_M9HyJb8oMKPV1utQQyA",
+      "handle": "@techradar",
+      "name": "TechRadar",
+      "refs": [
+        "future"
+      ]
+    },
+    {
+      "id": "UCr7ZFxNlDvb3waeoTN1_3mA",
+      "handle": "@TeenVogue",
+      "name": "Teen Vogue",
+      "refs": [
+        "conde"
+      ]
+    },
+    {
+      "id": "UCajrNVKvG2xVlVcSr3GcsDA",
+      "handle": "@Telemundo",
+      "name": "Telemundo",
+      "refs": [
+        "nbc"
+      ]
+    },
+    {
+      "id": "UCINb0wqPz-A0dV9nARjJlOQ",
+      "handle": "@TheDodo",
+      "name": "The Dodo",
+      "refs": [
+        "pmc"
+      ]
+    },
+    {
+      "id": "UC3sznuotAs2ohg_U__Jzj_Q",
+      "handle": "@FilmTheory",
+      "name": "The Film Theorists",
+      "refs": [
+        "theorist"
+      ]
+    },
+    {
+      "id": "UCHYoe8kQ-7Gn9ASOlmI0k6Q",
+      "handle": "@FoodTheory",
+      "name": "The Food Theorists",
+      "refs": [
+        "theorist"
+      ]
+    },
+    {
+      "id": "UCo_IB5145EVNcf8hw1Kku7w",
+      "handle": "@GameTheory",
+      "name": "The Game Theorists",
+      "refs": [
+        "theorist"
+      ]
+    },
+    {
+      "id": "UCZ8Sxmkweh65HetaZfR8YuA",
+      "handle": "@hollywoodreporter",
+      "name": "The Hollywood Reporter",
+      "refs": [
+        "pmc"
+      ]
+    },
+    {
+      "id": "UCJ7dtuZhjFSJvb_CZjWJkng",
+      "handle": "@TheList",
+      "name": "The List",
+      "refs": [
+        "static"
+      ]
+    },
+    {
+      "id": "UCd4t3EEUy0LUOM4MTdjpNHA",
+      "handle": "@StyleTheorists",
+      "name": "The Style Theorists",
+      "refs": [
+        "theorist"
+      ]
+    },
+    {
+      "id": "UCddiUEpeqJcYeBxX1IVBKvQ",
+      "handle": "@TheVerge",
+      "name": "The Verge",
+      "refs": [
+        "pmc"
+      ]
+    },
+    {
+      "id": "UCdxi8d8qRsRyUi2ERYjYb-w",
+      "handle": "@Therichest",
+      "name": "TheRichest",
+      "refs": [
+        "rich"
+      ]
+    },
+    {
+      "id": "UCY-4pT7awpmNacgbK56Odjg",
+      "handle": "@TheSportster",
+      "name": "TheSportster",
+      "refs": [
+        "sport"
+      ]
+    },
+    {
+      "id": "UC1Ydgfp2x8oLYG66KZHXs1g",
+      "handle": "@thethings",
+      "name": "TheThings Celebrity",
+      "refs": [
+        "things"
+      ]
+    },
+    {
+      "id": "UCUtWNBWbFL9We-cdXkiAuJA",
+      "handle": "@thisoldhouse",
+      "name": "This Old House",
+      "refs": [
+        "roku"
+      ]
+    },
+    {
+      "id": "UCqf2gzmKtH3PaAbt-qgFFsw",
+      "handle": "@TLC",
+      "name": "TLC",
+      "refs": [
+        "wbd"
+      ]
+    },
+    {
+      "id": "UC1DZpQ2DDExws9Zvl7UcSkg",
+      "handle": "@TNT",
+      "name": "TNT",
+      "refs": [
+        "wbd"
+      ]
+    },
+    {
+      "id": "UChDKyKQ59fYz3JO2fl0Z6sg",
+      "handle": "@TODAY",
+      "name": "TODAY",
+      "refs": [
+        "nbc"
+      ]
+    },
+    {
+      "id": "UCVWz7VUp9PtgUes838TJpAw",
+      "handle": "@tomshardware",
+      "name": "Tom's Hardware",
+      "refs": [
+        "future"
+      ]
+    },
+    {
+      "id": "UCFj5HES0-944pC-tjA16XqQ",
+      "handle": "@travelandleisure",
+      "name": "Travel + Leisure",
+      "refs": [
+        "people"
+      ]
+    },
+    {
+      "id": "UCJUAqHnkDX15IvFoXIGTm2A",
+      "handle": "@TravelChannel",
+      "name": "Travel Channel",
+      "refs": [
+        "wbd"
+      ]
+    },
+    {
+      "id": "UCb0xfM3HGOsqPYNAocXXNAQ",
+      "handle": "@trutv",
+      "name": "truTV",
+      "refs": [
+        "wbd"
+      ]
+    },
+    {
+      "id": "UCK6aWaZl2HXEXBvGplDFxMg",
+      "handle": "@TVGuide",
+      "name": "TV Guide",
+      "refs": [
+        "gamespot"
+      ]
+    },
+    {
+      "id": "UCq0OueAsdxH6b8nyAspwViw",
+      "handle": "@UniversalPictures",
+      "name": "Universal Pictures",
+      "refs": [
+        "nbc"
+      ]
+    },
+    {
+      "id": "UCwIWAbIeu0xI0ReKWOcw3eg",
+      "handle": "@Unspeakable",
+      "name": "Unspeakable",
+      "refs": [
+        "unspeakable"
+      ]
+    },
+    {
+      "id": "UCelOndCT8F0OmX1Hsph5vnQ",
+      "handle": "@usanetwork",
+      "name": "USA Network",
+      "refs": [
+        "versant"
+      ]
+    },
+    {
+      "id": "UCIsbLox_y9dCIMLd8tdC6qg",
+      "handle": "@VanityFair",
+      "name": "Vanity Fair",
+      "refs": [
+        "conde"
+      ]
+    },
+    {
+      "id": "UCgRQHK8Ttr1j9xCEpCAlgbQ",
+      "handle": "@variety",
+      "name": "Variety",
+      "refs": [
+        "pmc"
+      ]
+    },
+    {
+      "id": "UCHnyfMqiRRG1u-2MsSQLbXA",
+      "handle": "@veritasium",
+      "name": "Veritasium",
+      "refs": [
+        "veritasium"
+      ]
+    },
+    {
+      "id": "UCRXiA3h1no_PFkb1JCP0yMA",
+      "handle": "@Vogue",
+      "name": "Vogue",
+      "refs": [
+        "conde"
+      ]
+    },
+    {
+      "id": "UCLXo7UDZvByw2ixzpQCufnA",
+      "handle": "@Vox",
+      "name": "Vox",
+      "refs": [
+        "vox"
+      ]
+    },
+    {
+      "id": "UCG-cY3xD3S-oEkdM_5xHMxw",
+      "handle": "@Vulture",
+      "name": "Vulture",
+      "refs": [
+        "vox"
+      ]
+    },
+    {
+      "id": "UC_976xMxPgzIa290Hqtk-9g",
+      "handle": "@disneyanimation",
+      "name": "Walt Disney Animation Studios",
+      "refs": [
+        "disney"
+      ]
+    },
+    {
+      "id": "UCjmJDM5pRKbUlVIzDYYWb6g",
+      "handle": "@WarnerBros",
+      "name": "Warner Bros.",
+      "refs": [
+        "wbd"
+      ]
+    },
+    {
+      "id": "UCIQ5iN8wzGkKyXJeX6eR50Q",
+      "handle": "@warnerbrositalia",
+      "name": "Warner Bros. Italia",
+      "refs": [
+        "wbd"
+      ]
+    },
+    {
+      "id": "UC6xjsdLcitouy2_LcWPhkiA",
+      "handle": "@WarnerBrosBrasil",
+      "name": "WarnerBrosBrasil",
+      "refs": [
+        "wbd"
+      ]
+    },
+    {
+      "id": "UCftwRNsjfRo08xYE31tkiyw",
+      "handle": "@WIRED",
+      "name": "WIRED",
+      "refs": [
+        "conde"
+      ]
+    },
+    {
+      "id": "UCk4di8t80ySV8WIbX00ol8w",
+      "handle": "@WomensHealthMag",
+      "name": "Women's Health",
+      "refs": [
+        "hearst"
+      ]
+    },
+    {
+      "id": "UCHVnqStL6c3mQcKhWCZfhCQ",
+      "handle": "@WrestlingINC",
+      "name": "WrestlingINC",
+      "refs": [
+        "static"
+      ]
+    },
+    {
+      "id": "UCZyQcFvEE8VWNheDYyAHUzg",
+      "handle": "@wwd",
+      "name": "WWD",
+      "refs": [
+        "pmc"
+      ]
+    },
+    {
+      "id": "UCSexkM5a5pJ4idYdHAwVpMA",
+      "handle": "@xda",
+      "name": "xda-developers",
+      "refs": [
+        "tech"
+      ]
+    }
+  ]
+}
