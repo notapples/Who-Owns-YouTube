@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/project-logo.png" width="128" alt="Who Owns YouTube? logo">
+</p>
+
 # Who Owns YouTube?
 
 [![Install Who Owns YouTube?](https://img.shields.io/badge/Install-Userscript-2ea44f?style=for-the-badge)](https://raw.githubusercontent.com/notapples/Who-Owns-YouTube/main/who-owns-youtube.user.js)
