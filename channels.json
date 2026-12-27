@@ -55,8 +55,8 @@
     "fern": {
       "type": "pe",
       "party": "Electrify Video Partners",
-      "date": "Partnership began in 2024",
-      "note": "Electrify includes fern among its creator investments. Private equity firm Capital D backs Electrify. The size of the channel stake is unclear.",
+      "date": "Investment in 2025",
+      "note": "Electrify says it partnered with fern’s founders in 2024 and invested in 2025. Private equity firm Capital D backs Electrify. The channel stake is undisclosed.",
       "sources": [
         "https://www.electrify.video/news/electrify-names-digital-media-pioneer-tim-shey-as-chair-2",
         "https://www.electrify.video/our-brands",
@@ -90,8 +90,8 @@
       "date": "20 Jun 2023",
       "note": "Smosh’s founders bought back majority control of the company from Mythical.",
       "sources": [
-        "https://www.tubefilter.com/2023/06/20/anthony-padilla-ian-hecox-buy-smosh/",
-        "https://www.linkedin.com/posts/mythical-entertainment_smosh-co-founders-anthony-padilla-ian-hecox-activity-7076957079646683136-Iar7"
+        "https://www.youtube.com/watch?v=DwsZggwPRKc",
+        "https://www.tubefilter.com/2023/06/20/anthony-padilla-ian-hecox-buy-smosh/"
       ]
     },
     "mythical": {
@@ -137,11 +137,12 @@
     "dude": {
       "type": "investment",
       "party": "Highmount Capital",
-      "date": "Apr 2024",
-      "note": "Highmount arranged an equity investment in Dude Perfect. These sources do not establish the percentage or a change of control.",
+      "date": "9 Apr 2024",
+      "note": "Highmount Capital invested more than $100 million in Dude Perfect. The parties did not disclose a percentage or a transfer of control.",
       "sources": [
-        "https://www.yahoo.com/entertainment/youtube-dude-perfect-scores-100-132916985.html",
-        "https://www.linkedin.com/posts/pittco-management_dude-perfect-on-new-100m-investment-want-activity-7186740595372011522-ARrk"
+        "https://www.prnewswire.com/news-releases/dude-perfect-and-highmount-capital-announce-partnership-inclusive-of-strategic-growth-capital-302111238.html",
+        "https://www.prnewswire.com/news-releases/pittco-invests-in-dude-perfect-302120090.html",
+        "https://www.axios.com/2024/04/09/dude-perfect-investment-highmount-capital"
       ]
     },
     "theorist": {
@@ -533,9 +534,678 @@
       "sources": [
         "https://www.axelspringer.com/en/inside/babette-cyrek-in-the-spotlight-how-axel-springer-lives-inclusion"
       ]
+    },
+    "economics": {
+      "type": "company",
+      "party": "Lunar X",
+      "date": "2022",
+      "note": "Lunar X lists Economics Explained as a channel it acquired when it expanded beyond children’s animation.",
+      "sources": [
+        "https://www.lunar-x.com/about/",
+        "https://lunar-x.com/shows/economicsexplained/"
+      ]
+    },
+    "aperture": {
+      "type": "company",
+      "party": "Underknown",
+      "date": "10 Mar 2022",
+      "note": "Underknown announced its purchase of Mike McEwen’s video essay channel Aperture.",
+      "sources": [
+        "https://underknown.com/news/underknown-acquires-aperture/",
+        "https://www.tubefilter.com/2022/03/18/underknown-educational-youtube-content-acquire-aperture/"
+      ]
+    },
+    "animalogic": {
+      "type": "company",
+      "party": "Underknown",
+      "date": "22 Aug 2024",
+      "note": "Underknown purchased the Animalogic science channel from Blue Ant Media. The seller was the studio behind the show.",
+      "sources": [
+        "https://underknown.com/news/underknown-acquires-animalogic-from-blue-ant-media/"
+      ]
+    },
+    "insanity": {
+      "type": "company",
+      "party": "Wonderloom Media",
+      "date": "14 Jul 2026",
+      "note": "Wonderloom, formed by Content Partners and Ed Simpson, announced Dr. Insanity as its first channel acquisition.",
+      "sources": [
+        "https://www.prnewswire.com/news-releases/content-partners-and-ed-simpson-launch-wonderloom-media-a-digital-first-creator-economy-platform-302824278.html"
+      ]
+    },
+    "simpli": {
+      "type": "pe",
+      "party": "Electrify Video Partners",
+      "date": "Reported in 2025",
+      "note": "Media Ownership Monitor Germany verified that Electrify acquired 50–80% of the company behind Simplicissimus. Private equity firm Capital D invested in Electrify.",
+      "sources": [
+        "https://germany.mom-gmr.org/de/media/socialmedia/outlet/simplicissimus-115035/",
+        "https://capitald.com/portfolio/electrify-video-partners/"
+      ]
+    },
+    "unfassbar": {
+      "type": "pe",
+      "party": "Electrify Video Partners",
+      "date": "2025",
+      "note": "Electrify lists an investment in the Simplicissimus founders’ Unfassbar podcast. Capital D backs Electrify. The exact stake is undisclosed.",
+      "sources": [
+        "https://www.electrify.video/our-brands",
+        "https://capitald.com/portfolio/electrify-video-partners/"
+      ]
+    },
+    "rundown": {
+      "type": "pe",
+      "party": "Electrify Video Partners",
+      "date": "9 Jun 2026",
+      "note": "Electrify announced an investment in Rowan Cheung’s The Rundown, spanning its newsletter, education and video business. Capital D backs Electrify.",
+      "sources": [
+        "https://www.electrify.video/news/electrify-partners-with-the-rundown",
+        "https://capitald.com/portfolio/electrify-video-partners/"
+      ]
+    },
+    "starter": {
+      "type": "company",
+      "party": "HubSpot",
+      "date": "2026",
+      "note": "HubSpot acquired Pat Walls’ Starter Story, including the entrepreneurship media brand behind this channel.",
+      "sources": [
+        "https://blog.hubspot.com/marketing/hubspot-starter-story-acquisition",
+        "https://ir.hubspot.com/static-files/a4c0bbe9-83ff-47b3-89f6-259fecf58a2e#page=17"
+      ]
+    },
+    "futurepedia": {
+      "type": "company",
+      "party": "HubSpot",
+      "date": "3 Apr 2026",
+      "note": "HubSpot reported buying all ownership interests in Futurepedia, the AI education business behind this channel.",
+      "sources": [
+        "https://hubspot.gcs-web.com/static-files/2ade97b8-339f-4ed4-b8c5-597a8ba9f29c#page=24",
+        "https://newsletter.futurepedia.io/p/a-big-announcement-from-futurepedia"
+      ]
+    },
+    "tbpn": {
+      "type": "company",
+      "party": "OpenAI",
+      "date": "2 Apr 2026",
+      "note": "OpenAI acquired the technology show TBPN. Its announcement says the show retains editorial independence.",
+      "sources": [
+        "https://openai.com/index/openai-acquires-tbpn/"
+      ]
+    },
+    "doug": {
+      "type": "company",
+      "party": "The Chernin Group",
+      "date": "Jan 2023",
+      "note": "Doug DeMuro sold a majority stake in Cars & Bids to TCG for $37 million. The deal announced a plan to combine the auction company and his channel. A separate channel sale was not disclosed.",
+      "sources": [
+        "https://www.netinfluencer.com/youtuber-doug-demuro-says-hell-never-start-another-business-after-cars-and-bids/",
+        "https://www.tubefilter.com/2023/01/30/cars-and-bids-doug-demuro-the-chernin-group-investment-funding/",
+        "https://www.motor1.com/news/640942/doug-demuro-37-million-investment/"
+      ]
+    },
+    "gardening": {
+      "type": "investment",
+      "party": "The Chernin Group",
+      "date": "Jan 2022",
+      "note": "TCG invested $17.5 million in Kevin Espiritu’s Epic Gardening business. The announcement did not specify how much equity changed hands.",
+      "sources": [
+        "https://gpnmag.com/news/epic-gardening-receives-17-5-million-in-new-financing/"
+      ]
+    },
+    "goodgood": {
+      "type": "pe",
+      "party": "Creator Sports Capital & Manhattan West",
+      "date": "20 Mar 2025",
+      "note": "Creator Sports Capital led a $45 million round in Good Good Golf. Manhattan West Private Equity participated. The deal covered the group’s business, with no transfer of channel control announced.",
+      "sources": [
+        "https://goodgoodgolf.com/blogs/press-releases/good-good-golf-secures-45m-investment-to-fuel-expansion-across-media-commerce-and-live-experiences",
+        "https://manhattanwest.com/portfolio"
+      ]
+    },
+    "jomboy": {
+      "type": "minority",
+      "party": "Major League Baseball",
+      "date": "10 Jun 2025",
+      "note": "MLB bought a minority stake in Jimmy O’Brien’s Jomboy Media, the company behind these baseball shows. The exact percentage was not disclosed.",
+      "sources": [
+        "https://frontofficesports.com/article/mlb-investing-in-jomboy-media-in-effort-to-reach-more-baseball-fans/",
+        "https://www.mlb.com/press-release/press-release-mlb-and-jomboy-media-to-forge-strategic-partnership"
+      ]
+    },
+    "overlap": {
+      "type": "company",
+      "party": "Global",
+      "date": "6 Jan 2026",
+      "note": "Global acquired majority ownership of Gary Neville’s sports media group The Overlap. This channel is part of that group.",
+      "sources": [
+        "https://global.com/global-acquires-majority-stake-in-award-winning-sports-media-group-the-overlap/",
+        "https://www.theguardian.com/football/2026/jan/06/global-majority-stake-gary-neville-youtube-the-overlap"
+      ]
+    },
+    "goldbridge": {
+      "type": "company",
+      "party": "The Overlap → Global",
+      "date": "14 Apr 2026",
+      "note": "The Overlap acquired Mark Goldbridge’s The United Stand and That’s Football. The latter became Overlap Daily. Global owns a majority of The Overlap.",
+      "sources": [
+        "https://global.com/the-overlap-acquires-the-united-stand-and-thats-football/",
+        "https://global.com/the-overlap-goes-daily-with-an-all-star-football-line-up/",
+        "https://global.com/global-acquires-majority-stake-in-award-winning-sports-media-group-the-overlap/"
+      ]
+    },
+    "fellas": {
+      "type": "company",
+      "party": "Global",
+      "date": "7 Oct 2025",
+      "note": "Global acquired The Fellas Studios, founded by Calfreezy and TheBurntChip. Global lists this channel or show in the studio’s lineup. The deal was at studio level.",
+      "sources": [
+        "https://global.com/global-launches-global-studios-and-acquires-the-fellas-studios/",
+        "https://global.com/global-studios/"
+      ]
+    },
+    "goalhanger": {
+      "type": "minority",
+      "party": "The Chernin Group",
+      "date": "28 Jan 2026",
+      "note": "TCG took a minority stake and a board seat in Goalhanger. The deal concerns the podcast company and does not establish ownership of any host’s personal channel.",
+      "sources": [
+        "https://goalhanger.com/post/goalhanger-partners-with-the-chernin-group-tcg",
+        "https://goalhanger.com/",
+        "https://goalhanger.com/hosts"
+      ]
+    },
+    "sciencepod": {
+      "type": "minority",
+      "party": "The Chernin Group",
+      "date": "28 Jan 2026",
+      "note": "The Rest Is Science is a Goalhanger show. TCG invested in the production company and gained a board seat. The deal does not cover the hosts’ other channels.",
+      "sources": [
+        "https://goalhanger.com/post/goalhanger-partners-with-the-chernin-group-tcg",
+        "https://goalhanger.com/post/announcing-a-brand-new-show-from-goalhanger-the-rest-is-science"
+      ]
+    },
+    "firstwefeast": {
+      "type": "buyout",
+      "party": "Sean Evans, Chris Schonberger & partners",
+      "date": "12 Dec 2024",
+      "note": "The Hot Ones host and First We Feast founder led a group that bought First We Feast from BuzzFeed. Other investors included Mythical, Crooked Media and Soros Fund Management.",
+      "sources": [
+        "https://www.prnewswire.com/news-releases/first-we-feast-becomes-an-independent-multi-platform-media-company-and-content-studio-302330438.html"
+      ]
+    },
+    "jarvis": {
+      "type": "investment",
+      "party": "Mythical Creator Accelerator",
+      "date": "2021",
+      "note": "Jarvis Johnson was the first creator backed by Rhett & Link’s fund. The investment concerns his creator business. Individual deal terms were not disclosed.",
+      "sources": [
+        "https://www.tubefilter.com/2022/04/22/rhett-and-link-mythical-entertainment-accelerator-investment-daniel-thrasher-music/",
+        "https://techcrunch.com/2023/10/12/creators-raising-venture-capital-unsettling-or-genius/"
+      ]
+    },
+    "thrasher": {
+      "type": "investment",
+      "party": "Mythical Creator Accelerator",
+      "date": "Apr 2022",
+      "note": "Rhett & Link’s Mythical invested in Daniel Thrasher’s creator business. The individual terms were not disclosed.",
+      "sources": [
+        "https://www.tubefilter.com/2022/04/22/rhett-and-link-mythical-entertainment-accelerator-investment-daniel-thrasher-music/",
+        "https://techcrunch.com/2023/10/12/creators-raising-venture-capital-unsettling-or-genius/"
+      ]
+    },
+    "sorry": {
+      "type": "investment",
+      "party": "Mythical Creator Accelerator",
+      "date": "Aug 2023",
+      "note": "Mythical announced a multi-stage investment in Kelsey MacDermaid and Becky Wright’s DIY business. The individual terms were not disclosed.",
+      "sources": [
+        "https://www.tubefilter.com/2023/08/28/rhett-and-link-mythical-creator-accelerator-invests-the-sorry-girls/",
+        "https://techcrunch.com/2023/10/12/creators-raising-venture-capital-unsettling-or-genius/"
+      ]
+    },
+    "wood": {
+      "type": "investment",
+      "party": "Slow Ventures",
+      "date": "Aug 2025",
+      "note": "Slow Ventures invested $2 million in Jonathan Katz-Moses’ woodworking business, which includes KM Tools. No channel sale was announced.",
+      "sources": [
+        "https://snailmail.slow.co/p/why-a-woodworker-is-our-first-creator-out-of-creator-fund",
+        "https://techcrunch.com/2025/08/11/slow-ventures-cuts-first-check-from-60m-creator-fund-into-woodworking-founder/"
+      ]
+    },
+    "slowErin": {
+      "type": "investment",
+      "party": "Slow Ventures",
+      "date": "Reported Oct 2026",
+      "note": "Slow Ventures confirmed backing Erin McGoff’s creator business through its creator fund. The terms for her business were not published.",
+      "sources": [
+        "https://www.tubefilter.com/2026/10/02/slow-ventures-sam-lessin-megan-lightcap-creator-investment/"
+      ]
+    },
+    "slowVin": {
+      "type": "investment",
+      "party": "Slow Ventures",
+      "date": "Reported Oct 2026",
+      "note": "Slow Ventures’ creator fund backed VINwiki. The fund invests at the business level. There is no evidence here of a channel takeover.",
+      "sources": [
+        "https://www.tubefilter.com/2026/10/02/slow-ventures-sam-lessin-megan-lightcap-creator-investment/"
+      ]
+    },
+    "rebuildr": {
+      "type": "investment",
+      "party": "Slow Ventures",
+      "date": "Reported Oct 2026",
+      "note": "The creator fund backed physiotherapist Tayla Cannon’s business. The reported investment does not establish a sale of this account.",
+      "sources": [
+        "https://www.tubefilter.com/2026/10/02/slow-ventures-sam-lessin-megan-lightcap-creator-investment/"
+      ]
+    },
+    "steven": {
+      "type": "investment",
+      "party": "Slow Ventures & partners",
+      "date": "27 Oct 2025",
+      "note": "Slow Ventures led an investment in Steven.com, Steven Bartlett’s company for his media assets and other ventures, including The Diary Of A CEO. The $425 million figure was a valuation.",
+      "sources": [
+        "https://stevenbartlett.com/steven-bartletts-company-hits-425m-valuation/",
+        "https://www.tubefilter.com/2026/10/02/slow-ventures-sam-lessin-megan-lightcap-creator-investment/"
+      ]
+    },
+    "unwell": {
+      "type": "investment",
+      "party": "WTSL",
+      "date": "12 Aug 2026",
+      "note": "WTSL invested in Unwell, Alex Cooper and Matt Kaplan’s media company. The report describes financing for the company behind Call Her Daddy. It does not establish a sale of the show.",
+      "sources": [
+        "https://www.axios.com/2026/08/12/alex-cooper-unwell-500-million-valuation-investment"
+      ]
+    },
+    "jubilee": {
+      "type": "investment",
+      "party": "Jubilee Media investors",
+      "date": "28 Sep 2022",
+      "note": "Jason Y. Lee’s Jubilee Media announced a $1.1 million funding round. Investors included Patreon co-founder Sam Yam. No change in control was announced.",
+      "sources": [
+        "https://www.tubefilter.com/2022/09/28/jubilee-funding-round-million-wme-signs-nectar-brand/"
+      ]
+    },
+    "meidas": {
+      "type": "investment",
+      "party": "Soros Fund Management & partners",
+      "date": "7 Apr 2026",
+      "note": "MeidasTouch announced an investment round led by Soros Fund Management. The founders said they retained editorial and creative control.",
+      "sources": [
+        "https://www.meidasplus.com/p/meidastouch-is-expandingtime-to-grow",
+        "https://barrettmedia.com/2026/04/09/meidastouch-network-completes-round-of-funding-led-by-soros-management-fund/"
+      ]
+    },
+    "crooked": {
+      "type": "minority",
+      "party": "Soros Fund Management",
+      "date": "Sep 2022",
+      "note": "The founders of Crooked Media announced a minority investment in the company behind this show. No purchase of an individual host’s channel was announced.",
+      "sources": [
+        "https://www.yahoo.com/entertainment/crooked-media-hires-vice-lucinda-210000800.html",
+        "https://crooked.com/network/"
+      ]
+    },
+    "crime": {
+      "type": "investment",
+      "party": "The Chernin Group",
+      "date": "2025",
+      "note": "TCG invested $40 million in Ashley Flowers’ audiochuck, the company behind Crime Junkie. The report does not specify a controlling stake.",
+      "sources": [
+        "https://www.axios.com/newsletters/axios-pro-rata-c1ff1265-1f49-4726-99d4-337333666092",
+        "https://audiochuck.com/"
+      ]
+    },
+    "bitmine": {
+      "type": "minority",
+      "party": "BitMine → Beast Industries",
+      "date": "15 Jan 2026",
+      "note": "BitMine reported buying preferred shares in Jimmy Donaldson’s Beast Industries. This minority investment is separate from MrBeast’s video licensing deals.",
+      "sources": [
+        "https://www.sec.gov/Archives/edgar/data/1829311/000162828026072846/bmnr-20260831.htm",
+        "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-announces-200-million-investment-in-beast-industries-302662082.html"
+      ]
+    },
+    "physics": {
+      "type": "investment",
+      "party": "WestBridge Capital & GSV Ventures",
+      "date": "Jun 2022",
+      "note": "The two investors backed Physics Wallah’s $100 million first round. Alakh Pandey started the business as a teaching channel. The investment was in the education company.",
+      "sources": [
+        "https://techcrunch.com/2022/06/07/indian-edtech-physicswallah-becomes-unicorn-with-100-million-series-a-funding/",
+        "https://techcrunch.com/2024/09/19/indias-physics-wallah-raises-210m-at-2-8b-valuation-even-as-edtech-funding-remains-scarce/"
+      ]
+    },
+    "unacademy": {
+      "type": "company",
+      "party": "upGrad",
+      "date": "Closed in 2026",
+      "note": "Gaurav Munjal confirmed that upGrad completed its acquisition of Unacademy, which started as a YouTube education channel and later raised venture funding.",
+      "sources": [
+        "https://techcrunch.com/2026/09/01/indias-unacademy-sells-to-rival-upgrad-for-206m-about-94-less-than-its-peak-valuation/",
+        "https://techcrunch.com/2021/08/01/indian-edtech-unacademy-valued-at-3-44-billion-in-440-million-fundraise/"
+      ]
+    },
+    "simon": {
+      "type": "company",
+      "party": "Endemol Shine UK",
+      "date": "17 Aug 2015",
+      "note": "Endemol Shine UK acquired a controlling share in Simon Tofield’s animation company, including the Simon’s Cat series. This describes the original acquisition.",
+      "sources": [
+        "https://www.thewrap.com/simons-cat-simon-tofield-youtube-endemol-shine-uk/"
+      ]
+    },
+    "hoonigan": {
+      "type": "pe",
+      "party": "Wheel Pros → Clearlake Capital",
+      "date": "2 Sep 2021",
+      "note": "Hoonigan merged with Wheel Pros, which was backed by private equity firm Clearlake Capital at the time. This is a historical transaction.",
+      "sources": [
+        "https://www.prnewswire.com/news-releases/clearlake-capital-backed-wheel-pros-merges-with-hoonigan-301368065.html"
+      ]
+    },
+    "throttle": {
+      "type": "company",
+      "party": "Dennis Publishing",
+      "date": "7 Aug 2019",
+      "note": "Dennis acquired Adnan Ebrahim’s Car Throttle, including WTF1 at the time. This historical deal does not identify the current owner.",
+      "sources": [
+        "https://www.inpublishing.co.uk/articles/dennis-acquires-car-throttle-and-wtf1-14700"
+      ]
+    },
+    "race": {
+      "type": "company",
+      "party": "RAFA Media",
+      "date": "2024",
+      "note": "RAFA Media acquired The Race Media, including The Race and WTF1. The former WTF1 channel now uses the name RAFA TV.",
+      "sources": [
+        "https://www.linkedin.com/posts/the-race-media-ltd_the-race-joins-rafa-media-in-exciting-expansion-activity-7252611134313172992-IjHf",
+        "https://www.the-race.com/site-news/szafnauer-and-ex-fia-ceo-among-major-rafa-media-board-recruits/",
+        "https://socialcounts.org/youtube-channel-analytics/UCDxm-FbK9nmZKqHI19j-DOw"
+      ]
+    },
+    "thieves": {
+      "type": "investment",
+      "party": "Drake, Scooter Braun & others",
+      "date": "23 Oct 2018",
+      "note": "Drake and Scooter Braun became co-owners of Matthew “Nadeshot” Haag’s 100 Thieves in its Series A round. This covers the organization, not its members’ personal channels.",
+      "sources": [
+        "https://www.prnewswire.com/news-releases/100-thieves-raises-series-a-drake-and-scooter-braun-join-as-co-owners-300735817.html"
+      ]
+    },
+    "faze": {
+      "type": "buyout",
+      "party": "FaZe founders & Gigamoon Media",
+      "date": "31 Mar 2025",
+      "note": "After acquiring FaZe Clan, GameSquare sold its remaining 25.5% of FaZe Media to Gigamoon and FaZe founders. This concerns the media business, separate from esports operations.",
+      "sources": [
+        "https://investors.gamesquare.com/news/news-details/2025/GameSquare-Accelerates-Growth-of-Gaming-and-Esports-Experiences-Business-and-Divests-Remaining-Stake-of-FaZe-Media/default.aspx",
+        "https://www.axios.com/pro/media-deals/2024/05/16/gamesquare-spins-off-of-faze-clans-media-assets"
+      ]
+    },
+    "warp": {
+      "type": "buyout",
+      "party": "The Warp Zone creators",
+      "date": "2019",
+      "note": "Mythical acquired The Warp Zone in the Smosh transaction and returned full control of the channel and its intellectual property to its creators.",
+      "sources": [
+        "https://www.tubefilter.com/2019/04/04/the-warp-zone-defy-media-mythical-entertainment-smosh/"
+      ]
+    },
+    "rooster": {
+      "type": "buyout",
+      "party": "Burnie Burns & Box Canyon Productions",
+      "date": "5 Feb 2025",
+      "note": "Co-founder Burnie Burns and his studio reacquired the Rooster Teeth brand and many remaining assets after the studio closed. The deal did not include every former show.",
+      "sources": [
+        "https://www.tubefilter.com/2025/02/05/rooster-teeth-is-back-with-original-co-founder-burnie-burns-at-the-helm/"
+      ]
+    },
+    "death": {
+      "type": "buyout",
+      "party": "Original Death Battle team",
+      "date": "30 Jul 2024",
+      "note": "The team announced that the original creators had taken independent ownership and operation of Death Battle. Financial terms were not provided.",
+      "sources": [
+        "https://www.youtube.com/watch?v=HYO-YhT9lZE"
+      ]
+    },
+    "digital": {
+      "type": "buyout",
+      "party": "Digital Foundry team",
+      "date": "7 Aug 2025",
+      "note": "Digital Foundry announced that it bought IGN’s shareholding and became fully independent.",
+      "sources": [
+        "https://www.youtube.com/watch?v=tl7bIJ2yu4I"
+      ]
+    },
+    "dropout": {
+      "type": "buyout",
+      "party": "Sam Reich",
+      "date": "8 Jan 2020",
+      "note": "Sam Reich took primary ownership of CH Media, the company behind CollegeHumor and Dropout, from IAC. This was a change of ownership at the studio.",
+      "sources": [
+        "https://techcrunch.com/2020/01/08/iac-sells-collegehumor/",
+        "https://www.tubefilter.com/2020/01/08/iac-sells-collegehumor-to-longtime-exec-sam-reich-laying-off-100-employees/"
+      ]
+    },
+    "dorkly": {
+      "type": "company",
+      "party": "Lowbrow Studios",
+      "date": "May 2023",
+      "note": "Lowbrow Studios acquired Dorkly from CollegeHumor’s CH Media. The parties did not publish a price.",
+      "sources": [
+        "https://www.bubbleblabber.com/2023/05/lowbrow-studios-acquires-dorkly-from-ch-media/"
+      ]
+    },
+    "drawfee": {
+      "type": "buyout",
+      "party": "Drawfee team",
+      "date": "2020",
+      "note": "After Sam Reich took over CH Media, he helped the Drawfee creators become independent. Financial terms are unclear.",
+      "sources": [
+        "https://www.tubefilter.com/2020/01/08/iac-sells-collegehumor-to-longtime-exec-sam-reich-laying-off-100-employees/",
+        "https://bestofama.com/amas/ith3bv"
+      ]
+    },
+    "philly": {
+      "type": "company",
+      "party": "Revision3 · historical sale",
+      "date": "2013–2017",
+      "note": "Revision3 acquired Philip DeFranco’s business in 2013. DeFranco split from its successor, Group Nine, in 2017 and launched an independent operation.",
+      "sources": [
+        "https://www.tubefilter.com/2013/05/30/revision3-philip-defranco-creative/",
+        "https://www.tubefilter.com/2017/05/01/philip-defranco-elite-patreon-news-network/amp/"
+      ]
+    },
+    "sourcefed": {
+      "type": "company",
+      "party": "Revision3 · historical sale",
+      "date": "30 May 2013",
+      "note": "Revision3 acquired Philip DeFranco’s assets, including SourceFed. This is a historical record for the archived show.",
+      "sources": [
+        "https://www.tubefilter.com/2013/05/30/revision3-philip-defranco-creative/",
+        "https://www.tubefilter.com/2017/03/20/discovery-group-nine-media-philip-defranco-sourcefed-shutter/"
+      ]
+    },
+    "scoop": {
+      "type": "company",
+      "party": "Field Museum · historical sale",
+      "date": "2014",
+      "note": "The Green brothers sold The Brain Scoop to the Field Museum. Emily Graslie later announced her return as an independent producer. The 2014 sale does not establish current ownership.",
+      "sources": [
+        "https://www.tubefilter.com/2014/12/04/the-vlogbrothers-brain-scoop-sold-field-museum/",
+        "https://www.youtube.com/watch?v=Z7oFZogr99s"
+      ]
+    },
+    "maker": {
+      "type": "company",
+      "party": "Disney · historical sale",
+      "date": "7 May 2014",
+      "note": "Disney purchased Maker Studios. This entry covers the studio itself. Creators who joined its network did not necessarily sell their channels.",
+      "sources": [
+        "https://investors.thewaltdisneycompany.com/files/doc_financials/2016/q3/32ed16de-c4df-431b-914f-437c9714b781.pdf#page=10"
+      ]
+    },
+    "awesome": {
+      "type": "company",
+      "party": "DreamWorks Animation · historical sale",
+      "date": "May 2013",
+      "note": "DreamWorks acquired AwesomenessTV, the youth video company founded by Brian Robbins. The purchase concerned the parent business.",
+      "sources": [
+        "https://www.sec.gov/Archives/edgar/data/1297401/000129740116000026/dwa-12312015x10xk.htm",
+        "https://www.prnewswire.com/news-releases/dreamworks-animation-acquires-awesomenesstv-205586911.html"
+      ]
+    },
+    "tyt": {
+      "type": "investment",
+      "party": "3L Capital, WndrCo & partners",
+      "date": "8 Aug 2017",
+      "note": "The Young Turks announced a $20 million round led by 3L Capital. WndrCo took a stake in TYT Network. The round does not establish a controlling interest.",
+      "sources": [
+        "https://www.youtube.com/watch?v=rhx7IEV6uBk",
+        "https://www.yahoo.com/entertainment/jeffrey-katzenberg-wndrco-invests-tyt-network-part-20-140428634.html"
+      ]
+    },
+    "study": {
+      "type": "company",
+      "party": "Adda247",
+      "date": "Dec 2021",
+      "note": "Adda247 announced the purchase of StudyIQ Education, the exam preparation business behind this channel, for $20 million in cash and stock.",
+      "sources": [
+        "https://currentaffairs.adda247.com/studyiq-education/"
+      ]
+    },
+    "lasry": {
+      "type": "investment",
+      "party": "Slow Ventures",
+      "date": "Reported Oct 2026",
+      "note": "Slow Ventures confirmed backing textile creator Will Lasry’s business. The reported investment does not establish a change in channel control.",
+      "sources": [
+        "https://www.tubefilter.com/2026/10/02/slow-ventures-sam-lessin-megan-lightcap-creator-investment/"
+      ]
+    },
+    "theorycast": {
+      "type": "company",
+      "party": "Lunar X",
+      "date": "2022",
+      "note": "Lunar X acquired Theorist Media. This is the studio’s livestream and podcast channel, formerly GTLive. The date refers to the studio sale.",
+      "sources": [
+        "https://www.theoristmedia.com/about/",
+        "https://www.theoristmedia.com/shows/gtlive/",
+        "https://www.youtube.com/watch?v=ytiOWeRWTWc"
+      ]
+    },
+    "historyhit": {
+      "type": "company",
+      "party": "Little Dot Studios",
+      "date": "2020",
+      "note": "Little Dot Studios acquired Dan Snow’s History Hit, including its documentary and podcast business.",
+      "sources": [
+        "https://blog.littledotstudios.com/en-gb/news-views/dan-snows-history-hit-celebrates-10-years-of-bringing-the-past-to-life",
+        "https://blog.littledotstudios.com/en-gb/news-views/rich-young-appointed-managing-director-history-hit-and-fast-channels"
+      ]
+    },
+    "ringer": {
+      "type": "company",
+      "party": "Spotify",
+      "date": "2020",
+      "note": "Spotify acquired Bill Simmons’ The Ringer, the media company behind these shows. The deal covered the network.",
+      "sources": [
+        "https://newsroom.spotify.com/2025-03-13/bill-simmons-reflects-on-five-years-of-the-ringer/"
+      ]
+    },
+    "stool": {
+      "type": "buyout",
+      "party": "Dave Portnoy",
+      "date": "8 Aug 2023",
+      "note": "Founder Dave Portnoy bought back all of Barstool Sports from PENN. This transaction covered the company behind these shows.",
+      "sources": [
+        "https://www.sec.gov/Archives/edgar/data/921738/000092173823000050/penn-20230930.htm"
+      ]
+    },
+    "hustle": {
+      "type": "company",
+      "party": "HubSpot",
+      "date": "2021",
+      "note": "HubSpot acquired Sam Parr’s media business The Hustle. Its portfolio at the time included My First Million.",
+      "sources": [
+        "https://unbound.hubspot.com/speakers/sam-parr",
+        "https://ir.hubspot.com/news-releases/news-release-details/hubspot-signs-agreement-acquire-hustle-adding-content-help"
+      ]
+    },
+    "little": {
+      "type": "pe",
+      "party": "Moonbug → Candle Media",
+      "date": "9 Feb 2022",
+      "note": "Moonbug acquired the Little Angel network, including Little Angel and Little World. Blackstone backed Moonbug’s parent, Candle Media.",
+      "sources": [
+        "https://news.cision.com/moonbug-entertainment/r/moonbug-entertainment-acquires-little-angel-and-little-world--further-cementing-its-position-as-a-wo%2Cc3663597",
+        "https://www.tubefilter.com/2022/02/09/moonbug-owner-cocomelon-blippi-acquires-little-angel/",
+        "https://www.blackstone.com/news/press/moonbug-entertainment-to-be-acquired-by-next-generation-media-company-backed-by-kevin-mayer-tom-staggs-and-blackstone/"
+      ]
+    },
+    "toddler": {
+      "type": "pe",
+      "party": "Moonbug → Candle Media",
+      "date": "Feb 2019",
+      "note": "Moonbug bought Toddler Fun Learning, the company behind Gecko’s Garage. Blackstone-backed Candle Media later acquired Moonbug.",
+      "sources": [
+        "https://www.tubefilter.com/2019/02/12/moonbug-acquires-morphle-tv-toddler-fun-learning/",
+        "https://www.blackstone.com/news/press/moonbug-entertainment-to-be-acquired-by-next-generation-media-company-backed-by-kevin-mayer-tom-staggs-and-blackstone/",
+        "https://candlemedia.com/moonbug/"
+      ]
+    },
+    "oddbods": {
+      "type": "pe",
+      "party": "Moonbug → Candle Media",
+      "date": "24 May 2022",
+      "note": "Moonbug acquired One Animation, the studio behind Oddbods. Private equity backing came through Candle Media’s investor Blackstone.",
+      "sources": [
+        "https://www.moonbug.com/news/moonbug-entertainment-acquires-leading-singapore-production-studio-one-animation",
+        "https://www.blackstone.com/news/press/moonbug-entertainment-to-be-acquired-by-next-generation-media-company-backed-by-kevin-mayer-tom-staggs-and-blackstone/"
+      ]
+    },
+    "staticpe": {
+      "type": "pe",
+      "party": "Novacap → Static Media",
+      "date": "4 Apr 2023",
+      "note": "Private equity firm Novacap invested in the publisher Static Media. Its portfolio page does not disclose the percentage.",
+      "sources": [
+        "https://novacapcorp.com/news/novacap-partners-with-static-media-to-accelerate-growth-of-digital-media-portfolio/",
+        "https://novacapcorp.com/company/static-media/"
+      ]
+    },
+    "clevver": {
+      "type": "company",
+      "party": "Hearst",
+      "date": "2019",
+      "note": "After Defy Media closed, Hearst acquired the Clevver brand. Clevver News and Clevver Style relaunched under the new owner.",
+      "sources": [
+        "https://www.tubefilter.com/2019/04/15/clevver-news-style-return-defy-collapse/"
+      ]
+    },
+    "sporked": {
+      "type": "company",
+      "party": "Savage Ventures",
+      "date": "2025",
+      "note": "Savage Ventures acquired the Sporked food brand from Rhett & Link’s Mythical. This sale concerned Sporked alone.",
+      "sources": [
+        "https://www.prnewswire.com/news-releases/savage-ventures-acquires-sporkedcom-from-mythical-expanding-digital-publishing-and-social-video-portfolio-302646812.html"
+      ]
     }
   },
   "channels": [
+    {
+      "id": "UCnrX2_FoKieobtw19PiphDw",
+      "handle": "@100Thieves",
+      "name": "100 Thieves",
+      "refs": [
+        "thieves"
+      ]
+    },
     {
       "id": "UCBXNpF6k2n8dsI6nBH8q4sQ",
       "handle": "@123GO_",
@@ -657,6 +1327,14 @@
       ]
     },
     {
+      "id": "UCGetiqFX7l-8unkK1LyrG3A",
+      "handle": "@AdviceWithErin",
+      "name": "AdviceWithErin",
+      "refs": [
+        "slowErin"
+      ]
+    },
+    {
       "id": "UC4tAgeVdaNB5vD_mBoxg50w",
       "handle": "@allrecipes",
       "name": "Allrecipes",
@@ -689,6 +1367,22 @@
       ]
     },
     {
+      "id": "UCwg6_F2hDHYrqbNSGjmar4w",
+      "handle": "@animalogic",
+      "name": "Animalogic",
+      "refs": [
+        "animalogic"
+      ]
+    },
+    {
+      "id": "UCO5QSoES5yn2Dw7YixDYT5Q",
+      "handle": "@ApertureThinking",
+      "name": "Aperture",
+      "refs": [
+        "aperture"
+      ]
+    },
+    {
       "id": "UCzYfz8uibvnB7Yc1LjePi4g",
       "handle": "@Aphmau",
       "name": "Aphmau",
@@ -710,6 +1404,70 @@
       "name": "Avocado Couple I Crazy Comics",
       "refs": [
         "soul"
+      ]
+    },
+    {
+      "id": "UCWljxewHlJE3M7U_6_zFNyA",
+      "handle": "@AwesomenessTV",
+      "name": "Awesomeness",
+      "refs": [
+        "awesome"
+      ]
+    },
+    {
+      "id": "UCarq0l6XMR8qX3nYQjnlegg",
+      "handle": "@BachandArthur",
+      "name": "Bach and Arthur Podcast",
+      "refs": [
+        "fellas"
+      ]
+    },
+    {
+      "id": "UCvWl5O_ZQMeAxNjVV0O4cnA",
+      "handle": "@BarstoolBaseball",
+      "name": "Barstool Baseball",
+      "refs": [
+        "stool"
+      ]
+    },
+    {
+      "id": "UCC0N8SvRTdBobYO--JJeNjw",
+      "handle": "@BarstoolChicago",
+      "name": "Barstool Chicago",
+      "refs": [
+        "stool"
+      ]
+    },
+    {
+      "id": "UCiBStqXJXhJI9TZXMJ44_Ww",
+      "handle": "@BarstoolOutdoors",
+      "name": "Barstool Outdoors",
+      "refs": [
+        "stool"
+      ]
+    },
+    {
+      "id": "UCifWD4FBa4eaKK7HLF0PlTA",
+      "handle": "@BarstoolSportsTV",
+      "name": "Barstool Sports",
+      "refs": [
+        "stool"
+      ]
+    },
+    {
+      "id": "UC8BZMZxcXNJLkVtmR_cd1nA",
+      "handle": "@BarstoolYak",
+      "name": "Barstool Yak",
+      "refs": [
+        "stool"
+      ]
+    },
+    {
+      "id": "UCP032AGFh2KzzIUGylB9BjA",
+      "handle": "@BillSimmons",
+      "name": "Bill Simmons",
+      "refs": [
+        "ringer"
       ]
     },
     {
@@ -761,11 +1519,35 @@
       ]
     },
     {
+      "id": "UCyGi3eCuxko37WB6uUr7LjA",
+      "handle": "@callherdaddy",
+      "name": "Call Her Daddy",
+      "refs": [
+        "unwell"
+      ]
+    },
+    {
       "id": "UCOqhTsqySBCBTy571GArcXg",
       "handle": "@caranddriver",
       "name": "Car and Driver",
       "refs": [
         "hearst"
+      ]
+    },
+    {
+      "id": "UCNBbCOuAN1NZAuj0vPe_MkA",
+      "handle": "@CarThrottle",
+      "name": "Car Throttle",
+      "refs": [
+        "throttle"
+      ]
+    },
+    {
+      "id": "UCG72WbiCvdB6JKU-3YRP8Kg",
+      "handle": "@carsandbids",
+      "name": "Cars & Bids",
+      "refs": [
+        "doug"
       ]
     },
     {
@@ -897,11 +1679,44 @@
       ]
     },
     {
+      "id": "UCMT02e4ZJYFN2p8GKLugwvA",
+      "handle": "@ChicksintheOffice",
+      "name": "Chicks in the Office",
+      "refs": [
+        "stool"
+      ]
+    },
+    {
       "id": "UCI9dGhdza3qupiV0mVNO97A",
       "handle": "@chowhound",
       "name": "Chowhound",
       "refs": [
-        "static"
+        "static",
+        "staticpe"
+      ]
+    },
+    {
+      "id": "UCQjh-JVPNWfY-KsZS3RgRHw",
+      "handle": "@clevvernews",
+      "name": "Clevver News",
+      "refs": [
+        "clevver"
+      ]
+    },
+    {
+      "id": "UCGUkuAaBDkYPdUhIetzLQxQ",
+      "handle": "@clevverstyle",
+      "name": "Clevver Style",
+      "refs": [
+        "clevver"
+      ]
+    },
+    {
+      "id": "UCbdTs9fanN16NOrYSmq1JeQ",
+      "handle": "@ClevverTV",
+      "name": "ClevverTV",
+      "refs": [
+        "clevver"
       ]
     },
     {
@@ -969,11 +1784,35 @@
       ]
     },
     {
+      "id": "UCpRiMGGX2hM9zqv6FgXXbKg",
+      "handle": "@CrimeJunkie",
+      "name": "Crime Junkie",
+      "refs": [
+        "crime"
+      ]
+    },
+    {
       "id": "UC6pGDc4bFGD1_36IKv3FnYg",
       "handle": "@crunchyroll",
       "name": "Crunchyroll",
       "refs": [
         "sony"
+      ]
+    },
+    {
+      "id": "UC4wKw34XH0pzeeBZ8xT29Eg",
+      "handle": "@DSHHPodcast",
+      "name": "Dan Snow's History Hit",
+      "refs": [
+        "historyhit"
+      ]
+    },
+    {
+      "id": "UCnZx--LpG2spgmlxOcC-DRA",
+      "handle": "@danielthrasher",
+      "name": "Daniel Thrasher",
+      "refs": [
+        "thrasher"
       ]
     },
     {
@@ -985,11 +1824,43 @@
       ]
     },
     {
+      "id": "UCB9_VH_CNbbH4GfKu8qh63w",
+      "handle": "@deathbattle",
+      "name": "DEATH BATTLE!",
+      "refs": [
+        "death"
+      ]
+    },
+    {
       "id": "UCWMl6Xw3M37ti_C964vmYvg",
       "handle": "@delish",
       "name": "Delish",
       "refs": [
         "hearst"
+      ]
+    },
+    {
+      "id": "UC9PBzalIcEQCsiIkq36PyUA",
+      "handle": "@DigitalFoundry",
+      "name": "Digital Foundry",
+      "refs": [
+        "digital"
+      ]
+    },
+    {
+      "id": "UCC8zWIx8aBQme-x1nX9iZ0A",
+      "handle": "@dimension20show",
+      "name": "Dimension 20",
+      "refs": [
+        "dropout"
+      ]
+    },
+    {
+      "id": "UCGaO3wLV8_N1YFbMOtuaYqw",
+      "handle": "@dimension20shorts",
+      "name": "Dimension 20 Shorts",
+      "refs": [
+        "dropout"
       ]
     },
     {
@@ -1121,6 +1992,46 @@
       ]
     },
     {
+      "id": "UCHdos0HAIEhIMqUc9L3vh1w",
+      "handle": "@dorkly",
+      "name": "Dorkly",
+      "refs": [
+        "dorkly"
+      ]
+    },
+    {
+      "id": "UCsqjHFMB_JYTaEnf_vmTNqg",
+      "handle": "@DougDeMuro",
+      "name": "Doug DeMuro",
+      "refs": [
+        "doug"
+      ]
+    },
+    {
+      "id": "UCjnYCUIym8wNRjLtZCc6gNg",
+      "handle": "@DrInsanityCrime",
+      "name": "Dr Insanity",
+      "refs": [
+        "insanity"
+      ]
+    },
+    {
+      "id": "UCoal_hpPIPAnWlG-kWHLheA",
+      "handle": "@Drawfee",
+      "name": "Drawfee Show",
+      "refs": [
+        "drawfee"
+      ]
+    },
+    {
+      "id": "UCPDXXXJj9nax0fr0Wfc048g",
+      "handle": "@dropout",
+      "name": "Dropout",
+      "refs": [
+        "dropout"
+      ]
+    },
+    {
       "id": "UCRijo3ddMTht_IHyNSNXpNQ",
       "handle": "@dudeperfect",
       "name": "Dude Perfect",
@@ -1146,6 +2057,14 @@
       ]
     },
     {
+      "id": "UCZ4AMrDcNrfy3X6nsU8-rPg",
+      "handle": "@EconomicsExplained",
+      "name": "Economics Explained",
+      "refs": [
+        "economics"
+      ]
+    },
+    {
       "id": "UCV8Do0nwSrYP7lwPBS4LWpw",
       "handle": "@ELLE",
       "name": "ELLE",
@@ -1154,11 +2073,27 @@
       ]
     },
     {
+      "id": "UCN72FjV-mKjktLiaiV3zzJw",
+      "handle": "@EmpirePodUK",
+      "name": "Empire • World History",
+      "refs": [
+        "goalhanger"
+      ]
+    },
+    {
       "id": "UClWCQNaggkMW7SDtS3BkEBg",
       "handle": "@entertainmentweekly",
       "name": "Entertainment Weekly",
       "refs": [
         "people"
+      ]
+    },
+    {
+      "id": "UCSbyncU597LMwb3HhnAI_4w",
+      "handle": "@epicgardening",
+      "name": "Epic Gardening",
+      "refs": [
+        "gardening"
       ]
     },
     {
@@ -1258,6 +2193,14 @@
       ]
     },
     {
+      "id": "UCNdpD9V0PIrH1glUJ6RG4-w",
+      "handle": "@FaZeClan",
+      "name": "FaZe Clan",
+      "refs": [
+        "faze"
+      ]
+    },
+    {
       "id": "UCODHrzPMGbNv67e84WDZhQQ",
       "handle": "@fern-tv",
       "name": "fern",
@@ -1271,6 +2214,14 @@
       "name": "Fireship",
       "refs": [
         "coding"
+      ]
+    },
+    {
+      "id": "UCPD_bxCRGpmmeQcbe2kpPaA",
+      "handle": "@FirstWeFeast",
+      "name": "First We Feast",
+      "refs": [
+        "firstwefeast"
       ]
     },
     {
@@ -1290,11 +2241,35 @@
       ]
     },
     {
+      "id": "UCw3LGiL_bYbWrgpQ7w7QZrw",
+      "handle": "@ForePlayGolf",
+      "name": "Fore Play Golf",
+      "refs": [
+        "stool"
+      ]
+    },
+    {
+      "id": "UC_RovKmk0OCbuZjA8f08opw",
+      "handle": "@futurepedia_io",
+      "name": "Futurepedia",
+      "refs": [
+        "futurepedia"
+      ]
+    },
+    {
       "id": "UC2dIDJBf9W88PxGm-uHZPaQ",
       "handle": "@FXNetworks",
       "name": "FX Networks",
       "refs": [
         "disneytv"
+      ]
+    },
+    {
+      "id": "UCTcw8GqWQlFcc6ioeJQOMAQ",
+      "handle": "@GameChangerShorts",
+      "name": "Game Changer Shorts",
+      "refs": [
+        "dropout"
       ]
     },
     {
@@ -1338,6 +2313,14 @@
       ]
     },
     {
+      "id": "UChULBXQf9VDYAi3vRLu_U-w",
+      "handle": "@GeckosGarage",
+      "name": "Gecko's Garage - Trucks For Children",
+      "refs": [
+        "toddler"
+      ]
+    },
+    {
       "id": "UCmeds0MLhjfkjD_5acPnFlQ",
       "handle": "@GiantBomb",
       "name": "Giant Bomb",
@@ -1354,6 +2337,14 @@
       ]
     },
     {
+      "id": "UC_Mz3caBWZQMCjP0mGC-ZnQ",
+      "handle": "@Goalhanger-Podcasts",
+      "name": "Goalhanger",
+      "refs": [
+        "goalhanger"
+      ]
+    },
+    {
       "id": "UCxW1_hIpo3U7MWNbqzx9oXQ",
       "handle": "@goldderby",
       "name": "GoldDerby / Gold Derby",
@@ -1367,6 +2358,30 @@
       "name": "Golf Channel",
       "refs": [
         "versant"
+      ]
+    },
+    {
+      "id": "UCfi-mPMOmche6WI-jkvnGXw",
+      "handle": "@GoodGood",
+      "name": "Good Good",
+      "refs": [
+        "goodgood"
+      ]
+    },
+    {
+      "id": "UCbY_v56iMzSGvXK79X6f4dw",
+      "handle": "@goodgoodextra",
+      "name": "Good Good Extra",
+      "refs": [
+        "goodgood"
+      ]
+    },
+    {
+      "id": "UCADVRJMuJV07vEhGn0DcO_Q",
+      "handle": "@goodgoodpodcast",
+      "name": "Good Good Podcast",
+      "refs": [
+        "goodgood"
       ]
     },
     {
@@ -1438,7 +2453,8 @@
       "handle": "@HealthDigest",
       "name": "Health Digest",
       "refs": [
-        "static"
+        "static",
+        "staticpe"
       ]
     },
     {
@@ -1463,6 +2479,22 @@
       "name": "HISTORY",
       "refs": [
         "aetv"
+      ]
+    },
+    {
+      "id": "UCZwU2G-KVl-P-O-B35chZOQ",
+      "handle": "@HistoryHit",
+      "name": "History Hit",
+      "refs": [
+        "historyhit"
+      ]
+    },
+    {
+      "id": "UCXlfi8sf6cKGQ8sOd0-yRuw",
+      "handle": "@TheHoonigans",
+      "name": "Hoonigan",
+      "refs": [
+        "hoonigan"
       ]
     },
     {
@@ -1530,6 +2562,70 @@
       ]
     },
     {
+      "id": "UCoLUji8TYrgDy74_iiazvYA",
+      "handle": "@jarvis",
+      "name": "Jarvis Johnson",
+      "refs": [
+        "jarvis"
+      ]
+    },
+    {
+      "id": "UCR1PVwrPjpz0U_Fbju-BAzQ",
+      "handle": "@JarvisJohnsonGOLD",
+      "name": "Jarvis Johnson! GOLD",
+      "refs": [
+        "jarvis"
+      ]
+    },
+    {
+      "id": "UCpXppRbtiOXHv7zAPIjLxJw",
+      "handle": "@JarvisJohnsonLIVE",
+      "name": "Jarvis Johnson! LIVE",
+      "refs": [
+        "jarvis"
+      ]
+    },
+    {
+      "id": "UCBds9k2jbzHldPVEn6rSayQ",
+      "handle": "@JMBaseball",
+      "name": "JM Baseball",
+      "refs": [
+        "jomboy"
+      ]
+    },
+    {
+      "id": "UCl9E4Zxa8CVr2LBLD0_TaNg",
+      "handle": "@JomboyMedia",
+      "name": "Jomboy Media",
+      "refs": [
+        "jomboy"
+      ]
+    },
+    {
+      "id": "UCXBNF-A7QlYT3tT-B9N4ElA",
+      "handle": "@katzmosestools",
+      "name": "Jonathan Katz-Moses",
+      "refs": [
+        "wood"
+      ]
+    },
+    {
+      "id": "UCJjSDX-jUChzOEyok9XYRJQ",
+      "handle": "@jubilee",
+      "name": "Jubilee",
+      "refs": [
+        "jubilee"
+      ]
+    },
+    {
+      "id": "UCS7DF7CP_bOyZ2T1c1Uoz9g",
+      "handle": "@KFCRadio",
+      "name": "KFC Radio",
+      "refs": [
+        "stool"
+      ]
+    },
+    {
       "id": "UCvHhQJcsnDEoVMZWA5xnRZA",
       "handle": "@LaLaLife",
       "name": "La La Life",
@@ -1570,6 +2666,14 @@
       ]
     },
     {
+      "id": "UCvksjnr7kInzcIjMpJpqF2A",
+      "handle": "@littleangel",
+      "name": "Little Angel: Nursery Rhymes & Kids Songs",
+      "refs": [
+        "little"
+      ]
+    },
+    {
       "id": "UCKAqou7V9FAWXpZd9xtOg3Q",
       "handle": "@LittleBabyBum",
       "name": "Little Baby Bum - Nursery Rhymes & Kids Songs",
@@ -1578,11 +2682,28 @@
       ]
     },
     {
+      "id": "UCFBO5h2l4Py0hXtSzETH7mw",
+      "handle": "@LittleWorld",
+      "name": "Little World - Kids Songs & Nursery Rhymes",
+      "refs": [
+        "little"
+      ]
+    },
+    {
       "id": "UCP1iRaFlS5EYjJBryFV9JPw",
       "handle": "@Looper",
       "name": "Looper",
       "refs": [
-        "static"
+        "static",
+        "staticpe"
+      ]
+    },
+    {
+      "id": "UC7gzu5hzDc3qXzvKXp6hZkg",
+      "handle": "@MakerStudios",
+      "name": "Maker Studios",
+      "refs": [
+        "maker"
       ]
     },
     {
@@ -1615,6 +2736,14 @@
       "name": "Marvel UK",
       "refs": [
         "disney"
+      ]
+    },
+    {
+      "id": "UC9r9HYFxEQOBXSopFS61ZWg",
+      "handle": "@MeidasTouch",
+      "name": "MeidasTouch",
+      "refs": [
+        "meidas"
       ]
     },
     {
@@ -1678,7 +2807,8 @@
       "handle": "@MrBeast",
       "name": "MrBeast",
       "refs": [
-        "spotter"
+        "spotter",
+        "bitmine"
       ]
     },
     {
@@ -1703,6 +2833,14 @@
       "name": "MTV UK",
       "refs": [
         "skydance"
+      ]
+    },
+    {
+      "id": "UCyaN6mg5u8Cjy2ZI4ikWaug",
+      "handle": "@MyFirstMillionPod",
+      "name": "My First Million",
+      "refs": [
+        "hustle"
       ]
     },
     {
@@ -1818,6 +2956,14 @@
       ]
     },
     {
+      "id": "UCQCKnN9inc30A9f7IYP5_QA",
+      "handle": "@nectarcrush",
+      "name": "nectar",
+      "refs": [
+        "jubilee"
+      ]
+    },
+    {
       "id": "UCJNMUA0J-hgaTmiNEYZf2Jw",
       "handle": "@NewYorkMagazine",
       "name": "New York Magazine",
@@ -1854,7 +3000,16 @@
       "handle": "@NickiSwift",
       "name": "Nicki Swift",
       "refs": [
-        "static"
+        "static",
+        "staticpe"
+      ]
+    },
+    {
+      "id": "UCtlth0w7_mYqpHPViMhQ99Q",
+      "handle": "@Oddbods",
+      "name": "Oddbods - Official Channel",
+      "refs": [
+        "oddbods"
       ]
     },
     {
@@ -1863,6 +3018,14 @@
       "name": "Outdoor Life",
       "refs": [
         "recurrent"
+      ]
+    },
+    {
+      "id": "UCFxG3MxHC1ogUglvJeMHmVQ",
+      "handle": "@overlapdaily",
+      "name": "Overlap Daily",
+      "refs": [
+        "goldbridge"
       ]
     },
     {
@@ -1887,6 +3050,14 @@
       "name": "Paramount Plus",
       "refs": [
         "skydance"
+      ]
+    },
+    {
+      "id": "UC9PKpPDyCi_Jck8j3e6N-_g",
+      "handle": "@PardonMyTakePodcast",
+      "name": "Pardon My Take",
+      "refs": [
+        "stool"
       ]
     },
     {
@@ -1930,6 +3101,30 @@
       ]
     },
     {
+      "id": "UClFSU9_bUb4Rc6OYfTt5SPw",
+      "handle": "@PhilipDeFranco",
+      "name": "Philip DeFranco",
+      "refs": [
+        "philly"
+      ]
+    },
+    {
+      "id": "UCiGyWN6DEbnj2alu7iapuKQ",
+      "handle": "@PhysicsWallah",
+      "name": "Physics Wallah - Alakh Pandey",
+      "refs": [
+        "physics"
+      ]
+    },
+    {
+      "id": "UCjCJ2LaOIsPzOoXUTMDI3wg",
+      "handle": "@PitchSidePod",
+      "name": "Pitch Side",
+      "refs": [
+        "fellas"
+      ]
+    },
+    {
       "id": "UC7kI8WjpCfFoMSNDuRh_4lA",
       "handle": "@pitchfork",
       "name": "Pitchfork",
@@ -1959,6 +3154,22 @@
       "name": "Pocketnow",
       "refs": [
         "tech"
+      ]
+    },
+    {
+      "id": "UCKRoXz3hHAu2XL_k3Ef4vJQ",
+      "handle": "@podsaveamerica",
+      "name": "Pod Save America",
+      "refs": [
+        "crooked"
+      ]
+    },
+    {
+      "id": "UCWeKyWiFeb4YV8e3EibEqQw",
+      "handle": "@podsavetheworld",
+      "name": "Pod Save the World",
+      "refs": [
+        "crooked"
       ]
     },
     {
@@ -2002,11 +3213,35 @@
       ]
     },
     {
+      "id": "UCDxm-FbK9nmZKqHI19j-DOw",
+      "handle": "@weareRAFATV",
+      "name": "RAFA TV",
+      "refs": [
+        "race"
+      ]
+    },
+    {
       "id": "UC0v-tlzsn0QZwJnkiaUSJVQ",
       "handle": "@React",
       "name": "REACT",
       "refs": [
         "react"
+      ]
+    },
+    {
+      "id": "UCowq59Fx3ykFKujwDcisqPQ",
+      "handle": "@RingerMovies",
+      "name": "Ringer Movies",
+      "refs": [
+        "ringer"
+      ]
+    },
+    {
+      "id": "UCT83YP07yVuaH9J19YABhlw",
+      "handle": "@TheRingerNBA",
+      "name": "Ringer NBA",
+      "refs": [
+        "ringer"
       ]
     },
     {
@@ -2034,6 +3269,14 @@
       ]
     },
     {
+      "id": "UCzH3iADRIq1IJlIXjfNgTpA",
+      "handle": "@roosterteeth",
+      "name": "Rooster Teeth",
+      "refs": [
+        "rooster"
+      ]
+    },
+    {
       "id": "UCE0Wkd9Jcn2-TNo5G8bLQrA",
       "handle": "@RottenTomatoes",
       "name": "Rotten Tomatoes",
@@ -2055,6 +3298,14 @@
       "name": "Saturday Night Live",
       "refs": [
         "nbc"
+      ]
+    },
+    {
+      "id": "UCQ6ooac2K6sWf8gjlNR85eg",
+      "handle": "@savinggracepod",
+      "name": "Saving Grace",
+      "refs": [
+        "fellas"
       ]
     },
     {
@@ -2098,6 +3349,14 @@
       ]
     },
     {
+      "id": "UCH6vXjt-BA7QHl0KnfL-7RQ",
+      "handle": "@SimonsCat",
+      "name": "Simon's Cat",
+      "refs": [
+        "simon"
+      ]
+    },
+    {
       "id": "UC510QYlOlKNyhy_zdQxnGYw",
       "handle": "@Simplehistory",
       "name": "Simple History",
@@ -2106,11 +3365,20 @@
       ]
     },
     {
+      "id": "UCKGMHVipEvuZudhHD05FOYA",
+      "handle": "@Simplicissimus",
+      "name": "Simplicissimus",
+      "refs": [
+        "simpli"
+      ]
+    },
+    {
       "id": "UCpzF-K_aKFdEXleDCvskqug",
       "handle": "@SlashFilm",
       "name": "SlashFilm",
       "refs": [
-        "static"
+        "static",
+        "staticpe"
       ]
     },
     {
@@ -2150,11 +3418,35 @@
       ]
     },
     {
+      "id": "UC_gE-kg7JvuwCNlbZ1-shlA",
+      "handle": "@SourceFed",
+      "name": "SourceFed",
+      "refs": [
+        "sourcefed"
+      ]
+    },
+    {
       "id": "UCtYty94mQ6on0Q2oqD2erhg",
       "handle": "@southernliving",
       "name": "Southern Living",
       "refs": [
         "people"
+      ]
+    },
+    {
+      "id": "UChV3NHKFYgxe4k1ajuk_bbw",
+      "handle": "@SpittinChiclets",
+      "name": "Spittin' Chiclets",
+      "refs": [
+        "stool"
+      ]
+    },
+    {
+      "id": "UCBwdXhwxqb1js0u9KvA-oAw",
+      "handle": "@sporked",
+      "name": "Sporked",
+      "refs": [
+        "sporked"
       ]
     },
     {
@@ -2182,11 +3474,28 @@
       ]
     },
     {
+      "id": "UChhw6DlKKTQ9mYSpTfXUYqA",
+      "handle": "@starterstory",
+      "name": "Starter Story",
+      "refs": [
+        "starter"
+      ]
+    },
+    {
+      "id": "UCrC8mOqJQpoB7NuIMKIS6rQ",
+      "handle": "@StudyIQEducationLtd",
+      "name": "StudyIQ IAS",
+      "refs": [
+        "study"
+      ]
+    },
+    {
       "id": "UCeCfrca9s9gGaq4OEIiYz7w",
       "handle": "@SVG",
       "name": "SVG",
       "refs": [
-        "static"
+        "static",
+        "staticpe"
       ]
     },
     {
@@ -2198,11 +3507,44 @@
       ]
     },
     {
+      "id": "UCeQ5xiPb9TMpTQIjcscvBRg",
+      "handle": "@TalkinBaseball",
+      "name": "Talkin' Baseball",
+      "refs": [
+        "jomboy"
+      ]
+    },
+    {
+      "id": "UCzcaZfAmCJlCSoBOiNWx20Q",
+      "handle": "@TalkinYanks",
+      "name": "Talkin' Yanks",
+      "refs": [
+        "jomboy"
+      ]
+    },
+    {
       "id": "UCMPNQSisz7I3S3b1v7GsXXw",
       "handle": "@TastingTable",
       "name": "Tasting Table",
       "refs": [
-        "static"
+        "static",
+        "staticpe"
+      ]
+    },
+    {
+      "id": "UCdXIlSlQmXOnNMojSFTc6YA",
+      "handle": "@rebuildrapp",
+      "name": "Tayla Cannon | Physio",
+      "refs": [
+        "rebuildr"
+      ]
+    },
+    {
+      "id": "UC-DRzaGnL_vtBUpCFH5M0tg",
+      "handle": "@TBPNLive",
+      "name": "TBPN",
+      "refs": [
+        "tbpn"
       ]
     },
     {
@@ -2238,11 +3580,43 @@
       ]
     },
     {
+      "id": "UCdeGgFg6zdkblyelqGQOkpw",
+      "handle": "@TheOverlapBreakdown",
+      "name": "The Breakdown",
+      "refs": [
+        "overlap"
+      ]
+    },
+    {
+      "id": "UCGq-a57w-aPwyi3pW7XLiHw",
+      "handle": "@TheDiaryOfACEO",
+      "name": "The Diary Of A CEO",
+      "refs": [
+        "steven"
+      ]
+    },
+    {
       "id": "UCINb0wqPz-A0dV9nARjJlOQ",
       "handle": "@TheDodo",
       "name": "The Dodo",
       "refs": [
         "pmc"
+      ]
+    },
+    {
+      "id": "UCUucWR3OvzlZ4d9qLikokgw",
+      "handle": "@thefellas",
+      "name": "The Fellas",
+      "refs": [
+        "fellas"
+      ]
+    },
+    {
+      "id": "UC1lu9kJmV3aK59f4cP9DVbQ",
+      "handle": "@TheFellasStudios",
+      "name": "The Fellas Studios",
+      "refs": [
+        "fellas"
       ]
     },
     {
@@ -2278,11 +3652,124 @@
       ]
     },
     {
+      "id": "UCkWVA1_vkY9GLyuLAre97AQ",
+      "handle": "@TheHustleChannel",
+      "name": "The Hustle",
+      "refs": [
+        "hustle"
+      ]
+    },
+    {
       "id": "UCJ7dtuZhjFSJvb_CZjWJkng",
       "handle": "@TheList",
       "name": "The List",
       "refs": [
-        "static"
+        "static",
+        "staticpe"
+      ]
+    },
+    {
+      "id": "UCjXIw1GlwaY1IzpW_jN9iCQ",
+      "handle": "@TheOverlap",
+      "name": "The Overlap",
+      "refs": [
+        "overlap"
+      ]
+    },
+    {
+      "id": "UCaTxfj0BzL-MaCy-YUqPRoQ",
+      "handle": "@WeAreTheRace",
+      "name": "THE RACE",
+      "refs": [
+        "race"
+      ]
+    },
+    {
+      "id": "UCiP_U09vcptxT5S72jUmZgA",
+      "handle": "@restisclassified",
+      "name": "The Rest Is Classified",
+      "refs": [
+        "goalhanger"
+      ]
+    },
+    {
+      "id": "UCYJpsKWYfZU8kOHZf_tUzQw",
+      "handle": "@TheRestIsEntertainment",
+      "name": "The Rest Is Entertainment",
+      "refs": [
+        "goalhanger"
+      ]
+    },
+    {
+      "id": "UCkgsrOXWQNZRS_Cj8-_7sPw",
+      "handle": "@therestisfootball",
+      "name": "The Rest Is Football",
+      "refs": [
+        "goalhanger"
+      ]
+    },
+    {
+      "id": "UCUYK0BJZF3yNb2fw1EdAXUQ",
+      "handle": "@restishistorypod",
+      "name": "The Rest Is History",
+      "refs": [
+        "goalhanger"
+      ]
+    },
+    {
+      "id": "UCBLRu_evuoZwKSKQ4aI45kw",
+      "handle": "@restismoney",
+      "name": "The Rest Is Money",
+      "refs": [
+        "goalhanger"
+      ]
+    },
+    {
+      "id": "UCsufaClk5if2RGqABb-09Uw",
+      "handle": "@restispolitics",
+      "name": "The Rest Is Politics",
+      "refs": [
+        "goalhanger"
+      ]
+    },
+    {
+      "id": "UCII84rxnNkEjtk1zC3qTtbg",
+      "handle": "@RestPoliticsUS",
+      "name": "The Rest Is Politics US",
+      "refs": [
+        "goalhanger"
+      ]
+    },
+    {
+      "id": "UCg3hvCXDzFq6ZwSNcmZ62YA",
+      "handle": "@LeadingTRIP",
+      "name": "The Rest Is Politics: Leading",
+      "refs": [
+        "goalhanger"
+      ]
+    },
+    {
+      "id": "UCThg2IH7bNbIQF0hmXA9ECw",
+      "handle": "@TheRestIsScience",
+      "name": "The Rest Is Science",
+      "refs": [
+        "sciencepod"
+      ]
+    },
+    {
+      "id": "UCD-gEqpQXkH5ICMSausJ02g",
+      "handle": "@ringerverse",
+      "name": "The Ringer-Verse",
+      "refs": [
+        "ringer"
+      ]
+    },
+    {
+      "id": "UC8LUzR34nNX8KH3Edd0un1g",
+      "handle": "@TheRundownAI",
+      "name": "The Rundown AI",
+      "refs": [
+        "rundown"
       ]
     },
     {
@@ -2294,6 +3781,14 @@
       ]
     },
     {
+      "id": "UCMmVPVb0BwSIOWVeDwlPocQ",
+      "handle": "@UnitedStand",
+      "name": "The United Stand",
+      "refs": [
+        "goldbridge"
+      ]
+    },
+    {
       "id": "UCddiUEpeqJcYeBxX1IVBKvQ",
       "handle": "@TheVerge",
       "name": "The Verge",
@@ -2302,11 +3797,59 @@
       ]
     },
     {
+      "id": "UCIBJINNTKXHp7fkfpJqcpjw",
+      "handle": "@WarehouseGames",
+      "name": "The Warehouse Games",
+      "refs": [
+        "jomboy"
+      ]
+    },
+    {
+      "id": "UCSOkex4abVl14cZ4tLyUYzw",
+      "handle": "@TheWarpZone",
+      "name": "The Warp Zone",
+      "refs": [
+        "warp"
+      ]
+    },
+    {
+      "id": "UC1yBKRuGpC1tSM73A0ZjYjQ",
+      "handle": "@TheYoungTurks",
+      "name": "The Young Turks",
+      "refs": [
+        "tyt"
+      ]
+    },
+    {
+      "id": "UCkyfHZ6bY2TjqbJhiH8Y2QQ",
+      "handle": "@thebrainscoop",
+      "name": "thebrainscoop",
+      "refs": [
+        "scoop"
+      ]
+    },
+    {
+      "id": "UCAaegDUlb7doIKo0Rc1F08g",
+      "handle": "@theorycast",
+      "name": "TheoryCast",
+      "refs": [
+        "theorycast"
+      ]
+    },
+    {
       "id": "UCdxi8d8qRsRyUi2ERYjYb-w",
       "handle": "@Therichest",
       "name": "TheRichest",
       "refs": [
         "rich"
+      ]
+    },
+    {
+      "id": "UCSJWlswfVUgyVliZaEFoaBw",
+      "handle": "@TheSorryGirls",
+      "name": "TheSorryGirls",
+      "refs": [
+        "sorry"
       ]
     },
     {
@@ -2358,6 +3901,14 @@
       ]
     },
     {
+      "id": "UCZzfOkvfLKdKYEWAZ_Vc0zg",
+      "handle": "@ToddlerFunLearning",
+      "name": "Toddler Fun Learning",
+      "refs": [
+        "toddler"
+      ]
+    },
+    {
       "id": "UCVWz7VUp9PtgUes838TJpAw",
       "handle": "@tomshardware",
       "name": "Tom's Hardware",
@@ -2395,6 +3946,30 @@
       "name": "TV Guide",
       "refs": [
         "gamespot"
+      ]
+    },
+    {
+      "id": "UCx1VY57UmjU76Tgq8YwkklA",
+      "handle": "@unacademy",
+      "name": "Unacademy India",
+      "refs": [
+        "unacademy"
+      ]
+    },
+    {
+      "id": "UCdQwYksctqqiRwqp3PiJMWA",
+      "handle": "@UnacademyNEET",
+      "name": "Unacademy NEET",
+      "refs": [
+        "unacademy"
+      ]
+    },
+    {
+      "id": "UC9h7UoNb95t_b5A4eHmRnFw",
+      "handle": "@unfassbar",
+      "name": "UNFASSBAR – ein Simplicissimus Podcast",
+      "refs": [
+        "unfassbar"
       ]
     },
     {
@@ -2443,6 +4018,14 @@
       "name": "Veritasium",
       "refs": [
         "veritasium"
+      ]
+    },
+    {
+      "id": "UCefl-5pmhZmljwZTE2KrcdA",
+      "handle": "@VINwiki",
+      "name": "VINwiki",
+      "refs": [
+        "slowVin"
       ]
     },
     {
@@ -2502,6 +4085,14 @@
       ]
     },
     {
+      "id": "UC_rVOMkMvxaRkOHOpC3Dn1A",
+      "handle": "@wlasry",
+      "name": "Will Lasry",
+      "refs": [
+        "lasry"
+      ]
+    },
+    {
       "id": "UCftwRNsjfRo08xYE31tkiyw",
       "handle": "@WIRED",
       "name": "WIRED",
@@ -2522,7 +4113,16 @@
       "handle": "@WrestlingINC",
       "name": "WrestlingINC",
       "refs": [
-        "static"
+        "static",
+        "staticpe"
+      ]
+    },
+    {
+      "id": "UCSGFY2a_DYK8plQI_fcY_Xg",
+      "handle": "@wehaveways",
+      "name": "WW2 Pod: We Have Ways of Making You Talk",
+      "refs": [
+        "goalhanger"
       ]
     },
     {
