@@ -10,11 +10,11 @@ See who owns or invests in a YouTube channel. A small **⚠** beside the channel
 
 ## Install
 
-1. Install [Tampermonkey](https://www.tampermonkey.net/) in your browser.
+1. Install a userscript manager in your browser. **Recommended: [Violentmonkey](https://violentmonkey.github.io/) (open source).** Also works with [Tampermonkey](https://www.tampermonkey.net/).
 2. [Get the userscript](https://raw.githubusercontent.com/notapples/Who-Owns-YouTube/main/who-owns-youtube.user.js) and choose **Install**.
 3. Reload YouTube and try [Veritasium](https://www.youtube.com/@veritasium) or [Smosh](https://www.youtube.com/@smosh).
 
-If you see code instead of an install prompt, paste it into a new Tampermonkey script and save.
+If you see code instead of an install prompt, paste it into a new script in Violentmonkey (or Tampermonkey) and save.
 
 ## How to use it
 
@@ -34,7 +34,7 @@ The panel distinguishes ownership changes from minority investments and revenue 
 
 ### How do I know if a YouTube channel was bought by a company?
 
-Install this userscript in Tampermonkey, then browse YouTube. Channels with a documented ownership change, private-equity investment, minority stake, creator buyout, or revenue-licensing deal get a ⚠ beside their name. Hover or click it for the party involved, deal type, date, and sources.
+Install this userscript with [Violentmonkey](https://violentmonkey.github.io/) (recommended, open source) or Tampermonkey, then browse YouTube. Channels with a documented ownership change, private-equity investment, minority stake, creator buyout, or revenue-licensing deal get a ⚠ beside their name. Hover or click it for the party involved, deal type, date, and sources.
 
 ### Which channels does it cover?
 
