@@ -1,49 +1,41 @@
-<p align="center">
-  <img src="assets/project-logo.png" width="128" alt="Who Owns YouTube? logo">
-</p>
+<img align="right" src="assets/project-logo.png" width="88" alt="Who Owns YouTube? logo">
 
 # Who Owns YouTube?
 
-[![Install Who Owns YouTube?](https://img.shields.io/badge/Install-Userscript-2ea44f?style=for-the-badge)](https://raw.githubusercontent.com/notapples/Who-Owns-YouTube/main/who-owns-youtube.user.js)
+See who owns or invests in a YouTube channel as you browse. This userscript adds a small **⚠** beside channel names with documented deals. Open the marker to see the companies involved, the deal type, dates and sources.
 
-See who owns or invests in a YouTube channel. A small **⚠** beside the channel name shows where you can find details. Your feed stays the same.
+**[Install Who Owns YouTube?](https://raw.githubusercontent.com/notapples/Who-Owns-YouTube/main/who-owns-youtube.user.js)** · [Channel list](channels.json) · [Suggest a correction](https://github.com/notapples/Who-Owns-YouTube/issues/new)
 
 ## Install
 
-1. Install a userscript manager in your browser. **Recommended: [Violentmonkey](https://violentmonkey.github.io/) (open source).** Also works with [Tampermonkey](https://www.tampermonkey.net/).
-2. [Get the userscript](https://raw.githubusercontent.com/notapples/Who-Owns-YouTube/main/who-owns-youtube.user.js) and choose **Install**.
-3. Reload YouTube and try [Veritasium](https://www.youtube.com/@veritasium) or [Smosh](https://www.youtube.com/@smosh).
-
-If you see code instead of an install prompt, paste it into a new script in Violentmonkey (or Tampermonkey) and save.
+1. Add [Violentmonkey](https://violentmonkey.github.io/) or [Tampermonkey](https://www.tampermonkey.net/) to your browser.
+2. [Open the userscript](https://raw.githubusercontent.com/notapples/Who-Owns-YouTube/main/who-owns-youtube.user.js) and choose **Install**. If you see code, copy it into a new script in your manager and save.
+3. Reload YouTube. Try [Veritasium](https://www.youtube.com/@veritasium) or [Smosh](https://www.youtube.com/@smosh) to see a marked channel.
 
 ## How to use it
 
-- **Hover over ⚠** to see who’s involved, the type of deal and any known dates.
-- **Click or tap ⚠** to keep the panel open and read the sources.
-- **Press Esc** or click outside to close it.
+**Hover** over ⚠ for a summary. **Click or tap** to keep the panel open while you follow its sources. Press **Esc** or click outside the panel to close it. The script leaves your feed order unchanged.
+
+## How to read a channel’s ownership history
+
+The same marker covers several kinds of deals. Check the date and the source before drawing conclusions about who controls a channel today.
+
+| What the panel shows | What to look for |
+| --- | --- |
+| Acquisition or creator buyout | Who bought the channel or company, and whether ownership changed again later. |
+| Private equity or minority investment | Which business received the investment and how large a stake the investor acquired. |
+| Revenue licensing | Which videos or revenue streams the agreement covers. A creator can license revenue and keep the channel. |
+
+**No marker?** The channel may be missing from the list, the script may not have matched its handle, or the list may have failed to load. A missing marker tells you nothing definitive about independence.
 
 ## How it works
 
-The script loads the [channel list](channels.json) from GitHub and matches YouTube handles and channel IDs in your browser. The script never sends your watch history to GitHub.
+The [channel list](channels.json) covers more than 350 channels across gaming, news, entertainment and other categories.
 
-The panel distinguishes ownership changes from minority investments and revenue deals. Some deals are historical. A channel without a triangle may simply be missing from the list.
+The [userscript](who-owns-youtube.user.js) fetches the public channel database from GitHub and matches handles and channel IDs in your browser. Your watch history stays out of that request. Database updates don’t require reinstalling the script.
 
-[Suggest a channel or report a correction](https://github.com/notapples/Who-Owns-YouTube/issues/new) · [View the script](who-owns-youtube.user.js)
+[Suggest a channel or report a correction](https://github.com/notapples/Who-Owns-YouTube/issues/new) with the channel URL and a source for the deal.
 
-## Frequently asked questions
+## License
 
-### How do I know if a YouTube channel was bought by a company?
-
-Install this userscript with [Violentmonkey](https://violentmonkey.github.io/) (recommended, open source) or Tampermonkey, then browse YouTube. Channels with a documented ownership change, private-equity investment, minority stake, creator buyout, or revenue-licensing deal get a ⚠ beside their name. Hover or click it for the party involved, deal type, date, and sources.
-
-### Which channels does it cover?
-
-366 channels across creator, show, gaming, news, and entertainment categories, matched by handle or channel ID. The list lives in channels.json and updates without reinstalling the script.
-
-### Does it track my watch history?
-
-No. Matching happens in your browser. The script only downloads the public channel list from GitHub; it never sends your watch history anywhere.
-
-### A channel has no triangle. Is it independent?
-
-Not necessarily. It may simply be missing from the list or have no documented deal. Suggest a channel or correction via Issues.
+[MIT License](LICENSE)
